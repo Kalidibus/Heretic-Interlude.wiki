@@ -14,20 +14,25 @@ Subclasses as well. I love subclasses so want to include them. Also increases bu
 Heavy focus on physical mitigation. Passive ability prevents backrow from being targetted.
 ### Illusionist 
 Heavy focus on magical mitigation. Dodge focused? 
+### Tank 3
+### Tank 4
 
 ## Physical DPS
 ### Monk
 Focus on Chakra based standard attacks
-
 ### Reaper
 Focus on DoTs and status ailments
-
 ### Valkyrie
 A dragoon like class with a focus on jumps
+### pDPS 4
 
 ## Magic DPS
 ### Summoner
 Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
+### Sorceror
+Steady Elemental focused damage. Better sustain than Summoner
+### mDPS 3
+### mDPS 4
 
 ## Healer
 ### Scholar
@@ -36,6 +41,7 @@ Shield based healer
 Pure heavy healer
 ### Cultist
 Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
+### Healer 4
 
 ## Support
 ### Bard
@@ -56,11 +62,18 @@ Low utility in combat but has powerful abilities to increase XP gain for other u
 ## Pet Classes
 ### Necromancer
 Can summon various undead as well as capturing souls of defeated enemies. The stronger the enemy though, the greater the risk of failure.
-
 ### Beast Master
 Can summon various beasts as well as capturing live weakened enemies. The stronger the enemy the greater the risk of failure.
 
 # Hybrid Classes
+## Tank + pDPS
+### Berserker
+Can take high amounts of damage. Damage taken provides a bonus to next attack damage. 
+
+## Tank + mDPS
+### Dark Knight
+MP Bar acts as a shield. Can sacrifice HP for high damage attacks
+
 ## Tank + Support
 ### Shield Dancer
 Lightly clad unit with a formidable shield to protect allies while also providing supporting magic
@@ -69,13 +82,21 @@ Lightly clad unit with a formidable shield to protect allies while also providin
 ### Paladin
 Tanks and heals with white magic
 
-## Tank + DPS
-### Berserker
-Can take high amounts of damage. Damage taken provides a bonus to next attack damage. 
-
-### Dark Knight
-MP Bar acts as a shield. Can sacrifice HP for high damage attacks
-
-## Magic DPS + Physical DPS
+## pDPS + mDPS
 ### Rune Knight
 Can change the damage type applied to their sword to always target an enemies weaknesses
+
+## pDPS + Healer
+### Hybrid 1
+
+## pDPS + Support
+### Hybrid 1
+
+## mDPS + Healer 
+### Hybrid 1
+
+## mDPS + Support
+### Hybrid 1
+
+## Healer + Support
+### Hybrid 1
