@@ -7,19 +7,18 @@ Subclasses as well. I love subclasses so want to include them. Also increases bu
 
 # Pure Classes
 
-## Physical Tank
+## Tank
+### Fortress
+Heavy focus on physical mitigation. Passive ability prevents backrow from being targetted.
+### Illusionist 
+Heavy focus on magical mitigation. Dodge focused? 
 
-## Magic Tank
+## Physical DPS
 
-## Hybrid Tank
 
-## Physical Melee DPS
-
-## Physical Ranged DPS
-
-## Magic Melee DPS
-
-## Magic Ranged DPS
+## Magic DPS
+###Summoner
+Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
 
 ## Healer
 ### Scholar
@@ -28,20 +27,33 @@ Shield based healer
 Pure heavy healer
 ### Cultist
 Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
-## Buffer
 
-## Debuffer
+## Support
+### Bard
+Provides buffs with an emphasis on Offensive and MP recovery
+###Dancer
+Provides buffs with an emphasis on Defensive and HP recovery
 ### Ensealer
 A back-line magic user that binds enemies movements and abilities. Focused on locking down foes. Requires careful protection. 
+### Time Mage
+Provides haste and slow focused abilities
 
 # Hybrid Classes
-
-## Magic Tank + Physical Tank
-
-## Tank + Buffer
+## Tank + Support
 ### Shield Dancer
 Lightly clad unit with a formidable shield to protect allies while also providing supporting magic
 
 ## Tank + Healer
 ### Paladin
 Tanks and heals with white magic
+
+## Tank + DPS
+### Berserker
+Can take high amounts of damage. Damage taken provides a bonus to next attack damage. 
+
+### Dark Knight
+MP Bar acts as a shield. Can sacrifice HP for high damage attacks
+
+## Magic DPS + Physical DPS
+### Rune Knight
+Can change the damage type applied to their sword to always target an enemies weaknesses
