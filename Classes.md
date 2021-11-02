@@ -22,10 +22,17 @@ Subclasses as well. I love subclasses so want to include them. Also increases bu
 ## Magic Ranged DPS
 
 ## Healer
-
+### Scholar
+Shield based healer
+### Faith Healer
+Pure heavy healer
+### Cultist
+Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
 ## Buffer
 
 ## Debuffer
+### Ensealer
+A back-line magic user that binds enemies movements and abilities. Focused on locking down foes. Requires careful protection. 
 
 # Hybrid Classes
 
@@ -34,3 +41,7 @@ Subclasses as well. I love subclasses so want to include them. Also increases bu
 ## Tank + Buffer
 ### Shield Dancer
 Lightly clad unit with a formidable shield to protect allies while also providing supporting magic
+
+## Tank + Healer
+### Paladin
+Tanks and heals with white magic
