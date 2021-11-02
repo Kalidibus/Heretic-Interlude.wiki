@@ -14,10 +14,17 @@ Heavy focus on physical mitigation. Passive ability prevents backrow from being 
 Heavy focus on magical mitigation. Dodge focused? 
 
 ## Physical DPS
+### Monk
+Focus on Chakra based standard attacks
 
+### Reaper
+Focus on DoTs and status ailments
+
+### Valkyrie
+A dragoon like class with a focus on jumps
 
 ## Magic DPS
-###Summoner
+### Summoner
 Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
 
 ## Healer
@@ -37,6 +44,19 @@ Provides buffs with an emphasis on Defensive and HP recovery
 A back-line magic user that binds enemies movements and abilities. Focused on locking down foes. Requires careful protection. 
 ### Time Mage
 Provides haste and slow focused abilities
+
+## Looter
+### Adventurer
+Low utility in combat but has powerful abilities to increase loot drops
+### Veteran
+Low utility in combat but has powerful abilities to increase XP gain for other units
+
+## Pet Classes
+### Necromancer
+Can summon various undead as well as capturing souls of defeated enemies. The stronger the enemy though, the greater the risk of failure.
+
+### Beast Master
+Can summon various beasts as well as capturing live weakened enemies. The stronger the enemy the greater the risk of failure.
 
 # Hybrid Classes
 ## Tank + Support
