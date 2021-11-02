@@ -1,3 +1,5 @@
+21 Classes so far.
+
 Need to decide on what class progression looks like. I like the idea of treating it like Warframe where you find new classes via random encounters, boss drops, or main hub progression. 
 
 Question is, are these upgrades to existing classes that form a class tree, or is each class unique? Unique allows for more character designs, and also I like the idea of all classes being viable rather than old ones being removed from the pool at endgame. 
