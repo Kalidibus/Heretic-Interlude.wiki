@@ -13,40 +13,48 @@ Subclasses as well. I love subclasses so want to include them. Also increases bu
 ### Fortress
 Heavy focus on physical mitigation. Passive ability prevents backrow from being targetted.
 ### Illusionist 
-Heavy focus on magical mitigation. Dodge focused? 
-### Tank 3
-### Tank 4
+Backline tank with heavy focus on magical mitigation. Provides evasion bonus to whole team.
+### Strategist
+Backline tank that provides defensive buffs to party. Uses cover for mitigation. 
+### Nemesis 
+Frontline tank with extremely high stats that takes all damage. 
 
 ## Physical DPS
-### Monk
-Focus on Chakra based standard attacks
+### Fist
+STR style aesthetic. High physical damage with very little utility. Good at hitting frontline and high evasion targets.
+### Samurai
+Weeb aesthetic. High single target physical damage
 ### Reaper
-Focus on DoTs and status ailments
+Focus on DoTs and status ailments. Targets both front and backline.
 ### Valkyrie
-A dragoon like class with a focus on jumps
-### pDPS 4
+A dragoon like class with a focus on jumps. Good at targetting backline.
+### Ranger
+Bow class, good at targetting the backline.
 
 ## Magic DPS
 ### Summoner
 Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
 ### Sorceror
 Steady Elemental focused damage. Better sustain than Summoner
-### mDPS 3
-### mDPS 4
+### Hexer
+Focus on stacking Damage over time. Can inflict a variety of status ailments.
+### War-Mage
+Front line mage with high defensive stats. Good at frontline AoE damage.
 
 ## Healer
 ### Scholar
 Shield based healer
-### Faith Healer
+### Believer
 Pure heavy healer
 ### Cultist
 Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
-### Healer 4
+### Alchemist
+Can create healing items. Uses items with greater effectiveness.
 
 ## Support
 ### Bard
 Provides buffs with an emphasis on Offensive and MP recovery
-###Dancer
+### Dancer
 Provides buffs with an emphasis on Defensive and HP recovery
 ### Ensealer
 A back-line magic user that binds enemies movements and abilities. Focused on locking down foes. Requires careful protection. 
@@ -85,6 +93,9 @@ Tanks and heals with white magic
 ## pDPS + mDPS
 ### Rune Knight
 Can change the damage type applied to their sword to always target an enemies weaknesses
+
+##Magik Archer
+Bow class with focus on magical damage instead of physical
 
 ## pDPS + Healer
 ### Hybrid 1
