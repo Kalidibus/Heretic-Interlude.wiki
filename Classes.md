@@ -54,8 +54,10 @@ Can create healing items. Uses items with greater effectiveness.
 ## Support
 ### Bard
 Provides buffs with an emphasis on Offensive and MP recovery
-### Dancer
-Provides buffs with an emphasis on Defensive and HP recovery
+### Assistant
+Provides stronger buffs to specific units instead of full party
+### Poisoner 
+Offensive equivalent to the Alchemist. Can create various debilitating potions and use them with greater effectiveness. 
 ### Ensealer
 A back-line magic user that binds enemies movements and abilities. Focused on locking down foes. Requires careful protection. 
 ### Time Mage
@@ -63,15 +65,21 @@ Provides haste and slow focused abilities
 
 ## Looter
 ### Adventurer
-Low utility in combat but has powerful abilities to increase loot drops
+Low utility in combat but has powerful abilities to increase loot drops. Can unlock new items in stores.
 ### Veteran
 Low utility in combat but has powerful abilities to increase XP gain for other units
+### Merchant
+Low utility in combat but has powerful abilities to increase currency gain. Also lowers shop prices. 
 
 ## Pet Classes
 ### Necromancer
 Can summon various undead as well as capturing souls of defeated enemies. The stronger the enemy though, the greater the risk of failure.
 ### Beast Master
 Can summon various beasts as well as capturing live weakened enemies. The stronger the enemy the greater the risk of failure.
+
+## Other
+### Automation
+Comes blank with no abilities but can accept any classes abilities. 
 
 # Hybrid Classes
 ## Tank + pDPS
@@ -94,22 +102,24 @@ Tanks and heals with white magic
 ### Rune Knight
 Can change the damage type applied to their sword to always target an enemies weaknesses
 
-## Magik Archer
+### Magik Archer
 Bow class with focus on magical damage instead of physical
 
 ## pDPS + Healer
-### Enlightened
+### Balancer
 Monk style class with good physical damage and party wide heals via chakra
 
 ## pDPS + Support
-### 
+### Dancer
+Provides buffs with an emphasis on Defensive and HP recovery while also being capable of frontline damage
 
 ## mDPS + Healer 
-### 
+### Red Mage
+Access to white and black abilities
 
 ## mDPS + Support
 ### Enchanter
-Provides magick damage buffs to allies. 
+Provides magick damage buffs to allies. Like giving flame arrows to a Ranger etc.
 
 ## Healer + Support
 ### Hybrid 1
