@@ -94,20 +94,22 @@ Tanks and heals with white magic
 ### Rune Knight
 Can change the damage type applied to their sword to always target an enemies weaknesses
 
-##Magik Archer
+## Magik Archer
 Bow class with focus on magical damage instead of physical
 
 ## pDPS + Healer
-### Hybrid 1
+### Enlightened
+Monk style class with good physical damage and party wide heals via chakra
 
 ## pDPS + Support
-### Hybrid 1
+### 
 
 ## mDPS + Healer 
-### Hybrid 1
+### 
 
 ## mDPS + Support
-### Hybrid 1
+### Enchanter
+Provides magick damage buffs to allies. 
 
 ## Healer + Support
 ### Hybrid 1
