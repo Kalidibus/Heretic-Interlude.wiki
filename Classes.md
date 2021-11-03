@@ -1,11 +1,10 @@
-21 Classes so far.
+40 Classes to start.
 
-Need to decide on what class progression looks like. I like the idea of treating it like Warframe where you find new classes via random encounters, boss drops, or main hub progression. 
+Class progression similar to Warframe where you find new classes via random encounters, boss drops, loot, quests, or main hub progression. 
 
-Question is, are these upgrades to existing classes that form a class tree, or is each class unique? Unique allows for more character designs, and also I like the idea of all classes being viable rather than old ones being removed from the pool at endgame. 
+Subclass will be handled via talent trees. Subclass name can be defined by how many points put into that tree. No art change. 
 
-Subclasses as well. I love subclasses so want to include them. Also increases build diversity without needing to draw more assets. 
-
+Game starts with 1 Fortress, 1 Sorceror, 1 Fist, and 1 Scholar
 
 # Pure Classes
 
@@ -76,6 +75,8 @@ Low utility in combat but has powerful abilities to increase currency gain. Also
 Can summon various undead as well as capturing souls of defeated enemies. The stronger the enemy though, the greater the risk of failure.
 ### Beast Master
 Can summon various beasts as well as capturing live weakened enemies. The stronger the enemy the greater the risk of failure.
+### Succubus
+Charms enemy units to attack their own allies instead.
 
 ## Other
 ### Automation
@@ -87,7 +88,7 @@ Comes blank with no abilities but can accept any classes abilities.
 Can take high amounts of damage. Damage taken provides a bonus to next attack damage. 
 
 ## Tank + mDPS
-### Dark Knight
+### Fel Knight
 MP Bar acts as a shield. Can sacrifice HP for high damage attacks
 
 ## Tank + Support
@@ -101,7 +102,6 @@ Tanks and heals with white magic
 ## pDPS + mDPS
 ### Rune Knight
 Can change the damage type applied to their sword to always target an enemies weaknesses
-
 ### Magik Archer
 Bow class with focus on magical damage instead of physical
 
@@ -122,4 +122,5 @@ Access to white and black abilities
 Provides magick damage buffs to allies. Like giving flame arrows to a Ranger etc.
 
 ## Healer + Support
-### Hybrid 1
+### Fumemancer
+Uses invigorations to heal and buff allies.
