@@ -1,8 +1,7 @@
-### Milestone 1
-~~Working Title Screen~~
-- Basic battle scene with 1 enemy and 1 player character
-- GUI should allow Attack option only
-- HP reaching zero for either should trigger a WIN/LOSE condition as expected
+### Milestone 1 - DONE
+~~- Working Title Screen~~  
+~~- Basic battle scene with 1 enemy and 1 player character~~  
+~~- GUI should allow Attack option only~~  
 
 ### Milestone 2
 - Update battle scene to have 5 player characters and 5 enemies
