@@ -6,7 +6,7 @@
 ### Milestone 2
 ~~- Update battle scene to have 5 player characters and 5 enemies~~  
 ~~- Enemies and Players added dynamically and not hardcoded~~  
-~~- Player cycles through each character~ and chooses which enemy to attack
+~~- Player cycles through each character~~ and chooses which enemy to attack
 - Some degree of logic or random attack choices by the enemy
 - Update WIN/LOSE to occur when all units fall on either side
 
