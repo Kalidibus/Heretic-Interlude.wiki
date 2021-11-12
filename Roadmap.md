@@ -59,12 +59,16 @@
 - Make GUI theme and splash art load in.
 
 ### Milestone 13
+- Add a few more monsters with status effects, or other abilities.
+- Add 1 boss monster / encounter. 
+
+### Milestone 14
 - Implement a small basic room scene
 - One location can be interacted with to start battle scene
 - Win/Lose returns you to the small basic room
 - One other location can be interacted with to change party composition
 
-### Milestone 14
+### Milestone 15
 - Implement loot
 - Implement saved status of loot
 - Implement another location in small room with potions and bombs that can be purchased
