@@ -15,6 +15,7 @@
         - Make it so the UI can react to whatever number of party members there are, and not bug out if any are missing.  
 - Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost  
         - Make at least one ability a heal.  
+- Make BattleLog scroll, or at least retain the past two items. should be an append() function. 
 ~~- Implement an MP bar~~  
 
 ### Milestone 4
@@ -32,10 +33,10 @@
 - Implement a Switch option which will move a character from front to back / back to front
 
 ### Milestone 6 - Status Effects
-- Implement a Poison status effect
-- Implement a Sleep status effect
-- Implement a Frozen status effect
-- Implement a Burned status effect
+- Implement a Poison status effect (damage over time)
+- Implement a Sleep status effect (misses next turn)
+- Implement a Frozen status effect (misses next turn)
+- Implement a Burned status effect (damage over time)
 - Any others etc
 
 ### Milestone 7 - Mercenary (Tank)
