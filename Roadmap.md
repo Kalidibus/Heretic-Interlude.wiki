@@ -39,16 +39,16 @@
 - Implement a Burned status effect (damage over time)
 - Any others etc
 
-### Milestone 7 - Mercenary (Tank)
-- Implement the Mercenary base class with skills up to level 25 (example only)
+### Milestone 7 - Fortress 
+- Implement the Fortress base class with skills up to level 25 (example only)
 
-### Milestone 8 - Acolyte (Mage)
-- Implement the Acolyte base class with skills up to level 25 (example only)
+### Milestone 8 - Fel Mage 
+- Implement the Fel Mage base class with skills up to level 25 (example only)
 
-### Milestone 9 - Hunter (ranged physical)
+### Milestone 9 - Hunter
 - Implement the Hunter base class with skills up to level 25 (example only)
 
-### Milestone 10 - Cleric (healer)
+### Milestone 10 - Cleric
 - Implement the Cleric base class with skills up to level 25 (example only)
 
 ### Milestone 11 - Bard (support)
@@ -56,6 +56,7 @@
 
 ### Milestone 12
 - Implement a pause menu and save / load 
+- Make GUI theme and splash art load in.
 
 ### Milestone 13
 - Implement a small basic room scene
