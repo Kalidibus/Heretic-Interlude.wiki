@@ -6,14 +6,14 @@
 ### Milestone 2
 ~~- Update battle scene to have 5 player characters and 5 enemies~~  
 ~~- Enemies and Players added dynamically and not hardcoded~~  
-~~- Player cycles through each character~~ and chooses which enemy to attack  
+~~- Player cycles through each character and chooses which enemy to attack~~  
 ~~- Some degree of logic or random attack choices by the enemy~~  
 - Update WIN/LOSE to occur when all units fall on either side
 
 ### Milestone 3
 - Implement 5 player classes. Start basic with Fighter, Mage, Tank, Healer, Support
 - Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost
-- Implement an MP bar
+~~- Implement an MP bar~~
 
 ### Milestone 4
 - Implement a Defend option
