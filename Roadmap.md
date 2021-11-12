@@ -11,19 +11,24 @@
 ~~- Update WIN/LOSE to occur when all units fall on either side~~  
 
 ### Milestone 3
-- Implement 5 player classes. Start basic with Fighter, Mage, Tank, Healer, Support
-- Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost
-~~- Implement an MP bar~~
+- Implement 5 player classes. Start basic with Fighter, Mage, Tank, Healer, Support.  
+        - Make it so the UI can react to whatever number of party members there are, and not bug out if any are missing.  
+- Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost  
+        - Make at least one ability a heal.  
+~~- Implement an MP bar~~  
 
 ### Milestone 4
-- Implement a Defend option
-- Implement a Flee option
-- Implement an Items option
-    - Add some basic items like potions and bombs for now
+- Implement a Defend option  
+        - Consider overall stat buffs, and how best to integrate them  
+- Implement a Flee option  
+        - Changes scenes back to the start menu.   
+- Implement an Items option  
+    - Add some basic items like potions and bombs for now. Use Singleton resource for inventory management  
 
 ### Milestone 5
 - Implement a front row and back row for both sides
 - Make Enemies more likely to attack front row
+        - Consider overall aggro calculation. front row should innately have more. Switching should reduce aggro. Tank should have 1 ability to increase aggro.   
 - Implement a Switch option which will move a character from front to back / back to front
 
 ### Milestone 6 - Status Effects
