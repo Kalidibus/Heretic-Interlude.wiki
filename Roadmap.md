@@ -11,10 +11,10 @@
 ~~- Update WIN/LOSE to occur when all units fall on either side~~  
 
 ### Milestone 3
-- Implement 5 player classes. Start basic with Fighter, Mage, Tank, Healer, Support.  
-        - Make it so the UI can react to whatever number of party members there are, and not bug out if any are missing.  
-- Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost  
-        - Make at least one ability a heal.  
+~~- Implement 5 player classes. Start basic with Fighter, Mage, Tank, Healer, Support.~~    
+        ~~- Make it so the UI can react to whatever number of party members there are, and not bug out if any are missing.~~  
+~~- Add ability list that can be scrolled through and selected. For now make all copies of attack but with different names and damage amounts. Add an MP cost~~  
+       ~~- Make at least one ability a heal.~~  
 - Make BattleLog scroll, or at least retain the past two items. should be an append() function. 
 ~~- Implement an MP bar~~  
 
