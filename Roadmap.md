@@ -23,8 +23,8 @@
         ~~- Consider overall stat buffs, and how best to integrate them~~  
 ~~- Implement a Flee option~~  
         ~~- Changes scenes back to the start menu.~~   
-- Implement an Items option  
-    - Add some basic items like potions and bombs for now. Use Singleton resource for inventory management  
+~~- Implement an Items option~~
+    ~~- Add some basic items like potions and bombs for now. Use Singleton resource for inventory management~~  
 
 ### Milestone 5
 - Implement a front row and back row for both sides
