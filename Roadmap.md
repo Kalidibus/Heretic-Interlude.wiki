@@ -18,7 +18,7 @@
 ~~- Make BattleLog scroll, or at least retain the past two items. should be an append() function.~~ 
 ~~- Implement an MP bar~~  
 
-### Milestone 4
+### Milestone 4 - DONE
 ~~- Implement a Defend option~~  
         ~~- Consider overall stat buffs, and how best to integrate them~~  
 ~~- Implement a Flee option~~  
