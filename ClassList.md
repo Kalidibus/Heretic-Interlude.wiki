@@ -4,6 +4,14 @@ Class progression similar to Warframe where you find new classes via random enco
 
 Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, and 1 Forest Healer
 
+Damage Types:  
+- Infernal  
+- Deep  
+- Levin  
+- Earth  
+- Fel  
+- Virtue  
+
 # Pure Classes
 
 ## Tank
@@ -30,8 +38,10 @@ Heavy focus on physical mitigation for self and for the team. A classic meatshie
 
 ### Illusionist 
 Backline tank with heavy focus on magical mitigation. Provides evasion bonus to whole team.
+
 ### Strategist
 Backline tank that provides defensive buffs to party. Uses cover for mitigation. 
+
 ### Nemesis 
 Frontline tank with extremely high stats that takes all damage. 
 > Main Stats: HP, STR  
@@ -61,15 +71,40 @@ Weeb aesthetic. High single target physical damage
 ### Reaper
 Focus on DoTs and status ailments. Targets both front and backline.
 ### Valkyrie
-A dragoon like class with a focus on jumps. Good at targetting backline.
+A dragoon like class with a focus on jumps. Good at targeting backline.
 ### Ranger
-Bow class, good at targetting the backline.
+Bow class, good at targeting the backline.
 
 ## Magic DPS
 ### Summoner
-Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
+Large Nuke abilities. Takes 2 turns to summon for 2.5X damage.  
+Consider how these are unlocked. Consider why you would use one summon over another outside of elemental damage. If just elemental, you'll only have a few summons.  
+> Main Stats: INT  
+> Abilities:  
+> - Lamentation - Maw: Summons the primal Lamentation [MAW] dealing heavy raw damage to all enemies  
+> - Lamentation - Bone: Summons the primal Lamentation of [BONE] dealing heavy raw damage to all enemies  
+ 
 ### Fel Mage
-Steady Elemental focused damage. Better sustain than Summoner
+Steady Elemental focused damage. Better sustain than Summoner.  
+> Main Stats: INT  
+> Abilities:  
+> - Channeled Will: Restore MP  
+> - Doublecast: The next Spell will hit twice.
+> - Forbidden Gate: Tendrils surround self for next 3 turns. Enemies that hit self will take Fel damage.
+> - Eldritch Ritual: Increase Aggro. Increase INT. If hit in next turn, retaliate with Fel Bolt. 
+> - Fel Bolt: Fel attack with good damage (single target)  
+> - Fel Storm: Fel attack with moderate damage (enemy line)  
+> - Deep Bolt: Deep attack with good damage (single target)  
+> - Deep Storm: Deep attack with moderate damage (enemy line)   
+> - Infernal Bolt: Infernal attack with good damage (single target)  
+> - Infernal Storm: Infernal attack with moderate damage (enemy line)  
+> - Levin Bolt: Lightning attack with good damage (single target)  
+> - Levin Storm: Lightning attack with moderate damage (enemy line)  
+>  
+> Augments:  
+> - Traitors Gate: Forbidden Gate can be applied to allied units.  
+> - Elemental Tempest (element): Upgrades the associated Storm ability to Tempest. Hits all enemies instead of one line.  
+
 ### Hexer
 Focus on stacking Damage over time. Can inflict a variety of status ailments.
 ### War-Mage
