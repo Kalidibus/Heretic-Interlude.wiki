@@ -4,6 +4,8 @@ Augments may be specific to a certain class. In the future it would be good to h
 
 Other than that, there are several general purpose augments which allow for a degree of build customization outside of just gear. 
 
+High quality Ruins should be crafted from Boss drops. Boss drop chance could be affected by enabling a modifier to increase it's level? Higher level Boss means higher drop rate for the thing you need to craft the Ascendant Ruin.
+
 # Augment List:  
 ## Basic Stat Scaling Augments:  
 - **Ruin of Vitality** - Increase HP scaling to B
