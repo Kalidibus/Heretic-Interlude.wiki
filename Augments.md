@@ -4,8 +4,8 @@ Augments may be specific to a certain class. In the future it would be good to h
 
 Other than that, there are several general purpose augments which allow for a degree of build customization outside of just gear. 
 
-# Augment List:
-
+# Augment List:  
+## Basic Stat Scaling Augments:  
 - **Ruin of Vitality** - Increase HP scaling to B
 - **Greater Ruin of Vitality** - Increase HP scaling to A
 - **Ascendant Ruin of Vitality** - Increase HP scaling to S
@@ -27,3 +27,13 @@ Other than that, there are several general purpose augments which allow for a de
 - **Ruin of Virtue** - Increase FTH scaling to B
 - **Greater Ruin of Virtue** - Increase FTH scaling to A
 - **Ascendant Ruin of Virtue** - Increase FTH scaling to S
+
+## Other augments  
+- **Despised Icon** - Increase aggro
+- **Innocent Icon** - Decrease aggro
+- **NAME** - While in Back row, increase [stat] by 10%
+- **NAME** - While in Front row, increase [stat] by 10%
+- **NAME** - Healing spells cost 50% less mana
+- **NAME** - When being healed, increase [stat] by 10%
+- **NAME** - When damaged, increase [stat] by 10%
+- **NAME** - When a unit in same row attacks, follow up attack for 50% damage
