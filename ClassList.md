@@ -20,12 +20,15 @@ Heavy focus on physical mitigation for self and for the team. A classic meatshie
 > Main Stats: HP, DEF  
 > Abilities:  
 > - Taunt: Significantly increases likelihood of being targeted by enemies for the next few turns  
+> - Shield Tremor: Reduces enemy crit chance for the next few turns
+> - Full Cover: Take Defend action, while also designating one ally to protect, taking full damage for them.
 > - Fortify: Increases own DEF (or reduces damage taken) for next few turns  
 > - Bastion: Increases DEF for one row for 1 turn.  
 > - Accumulate Ire: (Passive) gain 1 "Ire" when hit while blocking.  
 > - Skull Splitter: Cost 1 Ire. An attack with a good chance to Stun an enemy  
 > - Vanguard Crush: Cost 1 Ire. A powerful single target attack  
 > - Shrapnel Burst: Cost 1 Ire. An attack that damages the enemy front line
+> - *Debillatio*: Cost 3 Ire. A powerful attack dealing significant damage to all enemies.
 >   
 > Augments:  
 > - Auto-Provoke: (Passive) Taunt is used at start of combat before first turn order.  
