@@ -10,7 +10,6 @@ Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, and 1 Forest Healer
 ### Fortress
 Heavy focus on physical mitigation for self and for the team. A classic meatshield style tank. Abilities focus on increasing chance to be targeted, increasing DEF/mitigation, and gaining "Ire" when being hit while blocking. Ire can be used to unleash powerful abilities. 
 > Main Stats: HP, DEF  
-> Weak Stats: SPD  
 > Abilities:  
 > - Taunt: Significantly increases likelihood of being targeted by enemies for the next few turns  
 > - Fortify: Increases own DEF (or reduces damage taken) for next few turns  
@@ -36,18 +35,27 @@ Backline tank that provides defensive buffs to party. Uses cover for mitigation.
 ### Nemesis 
 Frontline tank with extremely high stats that takes all damage. 
 > Main Stats: HP, STR  
-> Weak Stats:   
 > Abilities:  
 > - GIVE ME HARDER BATTLES: All party damage is redirected to self.
 > - BLOOD BURNER: (Passive) Damage taken in the last turn provides a bonus to STR
 > - LANDSLIDE CRUSH: A single target attack. Target's DEF is decreased. Has a chance to stun. 
-> - GOD HAS PERMITTED ME ONE MORE DAY ON THIS EARTH: All enemies SPD is reduced drastically for 1 turn
-> - AND I'M ABOUT TO MAKE IT EVERYBODIES PROBLEM: Combo - [GOD...] Damages all enemies. Low chance to stun all enemies.
-
+> - GOD HAS PERMITTED ME ONE MORE DAY ON THIS EARTH: All enemies SPD is reduced drastically for 1 turn. Low chance to stun all enemies.
+> - AND I'M ABOUT TO MAKE IT EVERYBODIES PROBLEM: Combo - [GOD...] Damages all enemies. Stunned enemies take double damage.  
 
 ## Physical DPS
 ### Bastard Fist
-STR style aesthetic. High physical damage with very little utility. Good at hitting frontline and high evasion targets.
+STR style aesthetic. High physical damage with very little utility. Good at hitting frontline targets. Focuses on buffing self, often at the expense of DEF. High Risk High reward. Can self sustain somewhat with Toughen Up. 
+
+> Main Stats: SPD, STR    
+> Abilities:  
+> - Crimson Rush: a flurry of blows on an enemy  
+> - Bastard Soul: increases STR  
+> - Madman's Gambit: rush enemy lines, dealing high damage to random enemies, but reduce DEF  
+> - Toughen Up: self heal a percentage of HP  
+> - Unrelenting Soul: increases STR and SPD but reduces DEF  
+> - Scarlet Sin: Combo - Crimson Rush - high damage single target attack  
+> - Vermillion Dance: Combo - Scarlet Sin - high damage to all front line enemies  
+
 ### Samurai
 Weeb aesthetic. High single target physical damage
 ### Reaper
