@@ -35,6 +35,15 @@ Backline tank with heavy focus on magical mitigation. Provides evasion bonus to 
 Backline tank that provides defensive buffs to party. Uses cover for mitigation. 
 ### Nemesis 
 Frontline tank with extremely high stats that takes all damage. 
+> Main Stats: HP, STR  
+> Weak Stats:   
+> Abilities:  
+> - GIVE ME HARDER BATTLES: All party damage is redirected to self.
+> - BLOOD BURNER: (Passive) Damage taken in the last turn provides a bonus to STR
+> - LANDSLIDE CRUSH: A single target attack. Target's DEF is decreased. Has a chance to stun. 
+> - GOD HAS PERMITTED ME ONE MORE DAY ON THIS EARTH: All enemies SPD is reduced drastically for 1 turn
+> - AND I'M ABOUT TO MAKE IT EVERYBODIES PROBLEM: Combo - [GOD...] Damages all enemies. Low chance to stun all enemies.
+
 
 ## Physical DPS
 ### Bastard Fist
