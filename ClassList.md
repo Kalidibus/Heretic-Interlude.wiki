@@ -52,6 +52,7 @@ Frontline tank with extremely high stats that takes all damage.
 > - GIVE ME HARDER BATTLES: All party damage is redirected to self.
 > - BLOOD BURNER: (Passive) Damage taken in the last turn provides a bonus to STR
 > - LANDSLIDE CRUSH: A single target attack. Target's DEF is decreased. Has a chance to stun. 
+> - Untethered: Passive - Cannot be buffed or debuffed by external sources.  
 > - GOD HAS PERMITTED ME ONE MORE DAY ON THIS EARTH: All enemies SPD is reduced drastically for 1 turn. Low chance to stun all enemies.
 > - AND I'M ABOUT TO MAKE IT EVERYBODIES PROBLEM: Combo - [GOD...] Damages all enemies. Stunned enemies take double damage.  
 
