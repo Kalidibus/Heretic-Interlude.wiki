@@ -39,3 +39,7 @@ High quality Ruins should be crafted from Boss drops. Boss drop chance could be 
 - **NAME** - When being healed, increase [stat] by 10%
 - **NAME** - When damaged, increase [stat] by 10%
 - **NAME** - When a unit in same row attacks, follow up attack for 50% damage
+
+## Lamentation 
+- **Ruin of Lamentation: Consumption** - Landing the killing blow on an enemy provides a 10% increase to all stats for the rest of the battle. Can stack.
+ 
