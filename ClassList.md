@@ -2,15 +2,33 @@
 
 Class progression similar to Warframe where you find new classes via random encounters, boss drops, loot, quests, or main hub progression. 
 
-Subclass will be handled via talent trees. Subclass name can be defined by how many points put into that tree. No art change. 
-
-Game starts with 1 Fortress, 1 Sorceror, 1 Fist, and 1 Scholar
+Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, and 1 Forest Healer
 
 # Pure Classes
 
 ## Tank
 ### Fortress
-Heavy focus on physical mitigation. Passive ability prevents backrow from being targetted.
+Heavy focus on physical mitigation for self and for the team. A classic meatshield style tank. Abilities focus on increasing chance to be targeted, increasing DEF/mitigation, and gaining "Ire" when being hit while blocking. Ire can be used to unleash powerful abilities. 
+> Main Stats: HP, DEF  
+> Weak Stats: SPD  
+> Abilities:  
+> - Taunt: Significantly increases likelihood of being targeted by enemies for the next few turns  
+> - Fortify: Increases own DEF (or reduces damage taken) for next few turns  
+> - Bastion: Increases DEF for one row for 1 turn.  
+> - Accumulate Ire: (Passive) gain 1 "Ire" when hit while blocking.  
+> - Skull Splitter: Cost 1 Ire. An attack with a good chance to Stun an enemy  
+> - Vanguard Crush: Cost 1 Ire. A powerful single target attack  
+> - Shrapnel Burst: Cost 1 Ire. An attack that damages the enemy front line
+>   
+> Augments:  
+> - Auto-Provoke: (Passive) Taunt is used at start of combat before first turn order.  
+> - Auto-Fortify: (Passive) Fortify is used at start of combat before first turn order.    
+> - Empathic Ire: (Passive) Ire is accumulated when any unit is hit while defending.  
+> - Independent Ire: (Passive) Ire is granted when being healed. Ire is not longer granted when being hit while Defending.  
+> - Sadistic Ire: (Passive) Ire is granted when unit uses Attack.  
+> - Ignorance: (Passive) Use DEF instead of RES when being attacked by magic attacks.  
+
+
 ### Illusionist 
 Backline tank with heavy focus on magical mitigation. Provides evasion bonus to whole team.
 ### Strategist
@@ -19,7 +37,7 @@ Backline tank that provides defensive buffs to party. Uses cover for mitigation.
 Frontline tank with extremely high stats that takes all damage. 
 
 ## Physical DPS
-### Fist
+### Bastard Fist
 STR style aesthetic. High physical damage with very little utility. Good at hitting frontline and high evasion targets.
 ### Samurai
 Weeb aesthetic. High single target physical damage
@@ -33,7 +51,7 @@ Bow class, good at targetting the backline.
 ## Magic DPS
 ### Summoner
 Large Nuke abilities. Takes 2 turns to summon for 2.5X damage. 
-### Sorceror
+### Fel Mage
 Steady Elemental focused damage. Better sustain than Summoner
 ### Hexer
 Focus on stacking Damage over time. Can inflict a variety of status ailments.
@@ -43,7 +61,7 @@ Front line mage with high defensive stats. Good at frontline AoE damage.
 ## Healer
 ### Scholar
 Shield based healer
-### Believer
+### Forest Healer
 Pure heavy healer
 ### Cultist
 Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
