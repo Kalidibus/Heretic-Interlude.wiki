@@ -36,7 +36,7 @@
 ~~- Implement a Poison status effect (damage over time)~~  
 ~~- Implement a Stun status effect (misses next turn)~~  
 ~~- Implement a Blind status effect (ACC Down)~~  
-~~- Implement a Burned status effect (damage over time)~  
+~~- Implement a Burned status effect (damage over time)~~  
 ~~- Any others etc~~  
 - Reblance stats, ~~how damage is calculated~~, how damage abilities scale... consider long term development and how it will impact between lv 1 and 100
 
