@@ -26,12 +26,12 @@
 ~~- Implement an Items option~~
     ~~- Add some basic items like potions and bombs for now. Use Singleton resource for inventory management~~  
 
-### Milestone 5
-~~- Implement a front row and back row for both sides~~
-~~- Make Enemies more likely to attack front row~~
+### Milestone 5 - DONE
+~~- Implement a front row and back row for both sides~~  
+~~- Make Enemies more likely to attack front row~~  
         ~~- Consider overall aggro calculation. front row should innately have more. Switching should reduce aggro. Tank should have 1 ability to increase aggro.~~  
-~~- Implement a Switch option which will move a character from front to back / back to front~~
-- add switch and rows to UI
+~~- Implement a Switch option which will move a character from front to back / back to front~~  
+~~- add switch and rows to UI~~  
 
 ### Milestone 6 - Status Effects and Stat balancing
 ~~- Implement a Poison status effect (damage over time)~~  
