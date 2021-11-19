@@ -74,3 +74,6 @@
 - Implement loot
 - Implement saved status of loot
 - Implement another location in small room with potions and bombs that can be purchased
+
+### Milestone 16 - Refinement
+- Update the row switch code to respect the characters original location in the line
