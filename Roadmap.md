@@ -43,28 +43,48 @@
 
 ### Milestone 7 - Fortress 
 - Implement the Fortress base class with skills up to level 25 (example only)
+- Finish character art for Fortress
 
 ### Milestone 8 - Fel Mage 
 - Implement the Fel Mage base class with skills up to level 25 (example only)
+- Finish character art for Fel Made
 
-### Milestone 9 - Shadow Hunter
+### Milestone 9 - Shade Hunter
 - Implement the Hunter base class with skills up to level 25 (example only)
+- Finish character art for Shade Hunter  
 
 ### Milestone 10 - Forest Healer (healer)
 - Implement the Cleric base class with skills up to level 25 (example only)
+- Finish character art for Forest Healer  
 
-### Milestone 11 - Bastard Fist (melee DPS) - DONE
+### Milestone 11 - Bastard Fist (melee DPS)
 ~~- Implement the Bard base class with skills up to level 25 (example only)~~
+- Finish character art for Bastard Fist  
 
-### Milestone 12
-- Implement a pause menu and save / load 
-- Make GUI theme and splash art load in.
+### Milestone 12 - Enemies
+- Finish abilities for 4 enemies (Kobold, Ratkin, Raklak, and _____)  
+- Finish enemy art for the above enemies  
 
 ### Milestone 13
-- Add a few more monsters with status effects, or other abilities.
-- Add 1 boss monster / encounter. 
+- Implement a pause menu and save / load 
+- Change to team turn based, and not one at a time combat.
 
-### Milestone 14
+### Milestone 14 - Major GUI update
+- Make GUI theme and splash art load in:  
+    - Sketch out everythings final location, if different from EO  
+    - Pick fonts  
+    - Design theme box for characters  
+    - Design HP / MP bars  
+    - Design enemy labels and HP bars  
+    - Design buttons for turn actions  
+    - Design skill selection boxes  
+    - Design target arrow and code it  
+    - Have character splash art appear on their turn  
+    - have some indication and timing for movement and damage of target/attacker respectively.  
+    - Design and code Dialogue box 
+
+### Milestone 15
+- Decide on 2D / 3D for overworld
 - Implement a small basic room scene
 - One location can be interacted with to start battle scene
 - Win/Lose returns you to the small basic room
@@ -77,3 +97,4 @@
 
 ### Milestone 16 - Refinement
 - Update the row switch code to respect the characters original location in the line
+- Fix any bugs in the issue log
