@@ -47,14 +47,14 @@
 ### Milestone 8 - Fel Mage 
 - Implement the Fel Mage base class with skills up to level 25 (example only)
 
-### Milestone 9 - Hunter
+### Milestone 9 - Shadow Hunter
 - Implement the Hunter base class with skills up to level 25 (example only)
 
-### Milestone 10 - Cleric
+### Milestone 10 - Forest Healer (healer)
 - Implement the Cleric base class with skills up to level 25 (example only)
 
-### Milestone 11 - Bard (support)
-- Implement the Bard base class with skills up to level 25 (example only)
+### Milestone 11 - Bastard Fist (melee DPS) - DONE
+~~- Implement the Bard base class with skills up to level 25 (example only)~~
 
 ### Milestone 12
 - Implement a pause menu and save / load 
