@@ -10,4 +10,4 @@ Inspirations are Etrian Odyssey, Disgaea, and Warframe primarily.
 
 [Core Concepts](https://github.com/Kalidibus/Test-RPG/wiki/CoreConcepts)
 
-[Classes](https://github.com/Kalidibus/Test-RPG/wiki/Classes)
+[Class List](https://github.com/Kalidibus/Test-RPG/wiki/Classlist)
