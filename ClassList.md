@@ -96,6 +96,7 @@ Steady Elemental focused damage. Better sustain than Summoner.
 > - Doublecast: The next Spell will hit twice.
 > - Forbidden Gate: Tendrils surround self for next 3 turns. Enemies that hit self will take Fel damage.
 > - Eldritch Ritual: Increase Aggro. Increase INT. If hit in next turn, retaliate with Fel Bolt. 
+> - Fel Catalyst: if enemy has status effects, will attempt to spread status effects and duration to nearby enemies. 
 > - Fel Bolt: Fel attack with good damage (single target)  
 > - Fel Storm: Fel attack with moderate damage (enemy line)  
 > - Deep Bolt: Deep attack with good damage (single target)  
