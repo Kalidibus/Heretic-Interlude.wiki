@@ -2,13 +2,13 @@
 
 Class progression similar to Warframe where you find new classes via random encounters, boss drops, loot, quests, or main hub progression. 
 
-Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, and 1 Forest Healer
+Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, 1 Forest Healer, and 1 Shade Hunter
 
 Damage Types:  
 - Infernal  
 - Deep  
 - Levin  
-- Earth  
+- Erde  
 - Fel  
 - Virtue  
 
