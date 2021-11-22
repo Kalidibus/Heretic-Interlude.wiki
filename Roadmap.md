@@ -41,9 +41,9 @@
 ~~- Any others etc~~  
 ~~- Reblance stats, ~~how damage is calculated~~, how damage abilities scale... consider long term development and how it will impact between lv 1 and 100~~
 
-### Milestone 7 - Fortress 
-- Implement the Fortress base class with skills up to level 25 (example only)
-- Finish character art for Fortress
+~~### Milestone 7 - Fortress~~ 
+~~- Implement the Fortress base class with skills up to level 25 (example only)~~
+~~- Finish character art for Fortress~~
 
 ### Milestone 8 - Fel Mage 
 - Implement the Fel Mage base class with skills up to level 25 (example only)
