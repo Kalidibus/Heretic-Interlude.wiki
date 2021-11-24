@@ -46,7 +46,8 @@
 ~~- Finish character art for Fortress~~  
 
 ### Milestone 8 - Fel Mage 
-- Implement the Fel Mage base class with skills up to level 25 (example only)
+~~- Implement the Fel Mage base class with skills up to level 25 (example only)~~  
+~~- Implement working elemental resitances and assign a weak / strong element to each enemy~~  
 - Finish character art for Fel Made
 
 ### Milestone 9 - Shade Hunter
@@ -71,15 +72,15 @@
 
 ### Milestone 14 - Major GUI update
 - Make GUI theme and splash art load in:  
-    - Sketch out everythings final location, if different from EO  
+    ~~- Sketch out everythings final location, if different from EO~~  
     - Pick fonts  
-    - Design theme box for characters  
-    - Design HP / MP bars  
-    - Design enemy labels and HP bars  
+    ~~- Design theme box for characters~~  
+    ~~- Design HP / MP bars~~  
+    - Design enemy labels and ~~HP bars~~  
     - Design buttons for turn actions  
     - Design skill selection boxes  
     - Design target arrow and code it  
-    - Have character splash art appear on their turn  
+    ~~- Have character splash art appear on their turn~~  
     - have some indication and timing for movement and damage of target/attacker respectively.  
     - Design and code Dialogue box 
 
