@@ -4,13 +4,19 @@ Class progression similar to Warframe where you find new classes via random enco
 
 Game starts with 1 Fortress, 1 Fel Mage, 1 Bastard Fist, 1 Forest Healer, and 1 Shade Hunter
 
-Damage Types:  
+Elemental Damage Types:  
 - Infernal  
 - Deep  
 - Levin  
 - Erde  
 - Fel  
 - Virtue  
+
+Physical Damage Types:  
+- Slash  
+- Impact  
+- Pierce  
+- True
 
 # Pure Classes
 
@@ -63,12 +69,12 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 > Main Stats: SPD, STR    
 > Abilities:  
 > - Crimson Rush: a flurry of blows on an enemy  
-> - Bastard Soul: increases STR  
-> - Madman's Gambit: rush enemy lines, dealing high damage to random enemies, but reduce DEF  
-> - Toughen Up: self heal a percentage of HP  
-> - Unrelenting Soul: increases STR and SPD but reduces DEF  
 > - Scarlet Sin: Combo - Crimson Rush - high damage single target attack  
 > - Vermillion Dance: Combo - Scarlet Sin - high damage to all front line enemies  
+> - Bastard Soul: increases STR  
+> - Unrelenting Soul: increases STR and SPD but reduces DEF  
+> - Sheer Grit: self heal a percentage of HP   
+> - Footwork (Passive): Evasion further scales with Speed stat.
 
 ### Samurai
 Weeb aesthetic. High single target physical damage
@@ -76,8 +82,8 @@ Weeb aesthetic. High single target physical damage
 Focus on DoTs and status ailments. Targets both front and backline.
 ### Valkyrie
 A dragoon like class with a focus on jumps. Good at targeting backline.
-### Ranger
-Bow class, good at targeting the backline.
+### Shade Hunter
+Bow class, good at targeting the backline. Inflicts DoTs and AoE of differing physical damage types. Deals bonus damage to weakened enemies. 
 
 ## Magic DPS
 ### Summoner
