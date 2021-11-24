@@ -85,6 +85,13 @@ A dragoon like class with a focus on jumps. Good at targeting backline.
 ### Shade Hunter
 Bow class, good at targeting the backline. Inflicts DoTs and AoE of differing physical damage types. Deals bonus damage to weakened enemies. 
 
+> Main Stats: SPD, STR    
+> Abilities:  
+> - Vipers Bite: fire a poisoned arrow with a chance to inflict poison on an enemy. Moderate damage scales with SPD  
+> - Burning Shot: fire a flaming arrow with a chance to inflict burn on an enemy. Moderate damage scales with SPD  
+> - Bladed volley: hit all back line enemies for modest damage. Scales with speed. Slash damage instead of piercing. 
+
+
 ## Magic DPS
 ### Summoner
 Large Nuke abilities. Takes 2 turns to summon for 2.5X damage.  
