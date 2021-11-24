@@ -69,6 +69,7 @@
 ### Milestone 13
 - Implement a pause menu and save / load 
 - Change to team turn based, and not one at a time combat.
+- Fix Stun not working
 
 ### Milestone 14 - Major GUI update
 - Make GUI theme and splash art load in:  
