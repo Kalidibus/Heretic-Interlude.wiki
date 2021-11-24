@@ -75,6 +75,11 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 > - Unrelenting Soul: increases STR and SPD but reduces DEF  
 > - Sheer Grit: self heal a percentage of HP   
 > - Footwork (Passive): Evasion further scales with Speed stat.
+> Augments:  
+> - Counter Crush: Evading an attack upgrades the combo count
+
+
+
 
 ### Samurai
 Weeb aesthetic. High single target physical damage
@@ -85,12 +90,16 @@ A dragoon like class with a focus on jumps. Good at targeting backline.
 ### Shade Hunter
 Bow class, good at targeting the backline. Inflicts DoTs and AoE of differing physical damage types. Deals bonus damage to weakened enemies. 
 
-> Main Stats: SPD, STR    
+> Main Stats: SPD
 > Abilities:  
 > - Vipers Bite: fire a poisoned arrow with a chance to inflict poison on an enemy. Moderate damage scales with SPD  
 > - Burning Shot: fire a flaming arrow with a chance to inflict burn on an enemy. Moderate damage scales with SPD  
 > - Bladed volley: hit all back line enemies for modest damage. Scales with speed. Slash damage instead of piercing. 
-
+> - Isolate Prey: Target weak links in the enemies lines. Moderate piercing damage that scales with SPD. Deal bonus damage for each status ailment on target.  
+> - Plate Crusher: Impact based shot with a moderate chance to reduce an enemies DEF. 
+> Augments:
+> - Unfettered Beast: Increase EVD, SPD, and STR proportionally to the number of incapacitated party members. 75% increase for each.
+> - Patient Huntress: Poison and Burn status effects deal 2x damage.  
 
 ## Magic DPS
 ### Summoner
