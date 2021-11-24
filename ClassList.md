@@ -83,6 +83,10 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 
 ### Samurai
 Weeb aesthetic. High single target physical damage
+
+> Abilities:  
+> - Challenger: Single target slashing attack. Deals damage proportional to STR and the number of buffs on an enemy. 
+
 ### Reaper
 Focus on DoTs and status ailments. Targets both front and backline.
 ### Valkyrie
