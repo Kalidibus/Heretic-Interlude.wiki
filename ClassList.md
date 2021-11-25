@@ -101,7 +101,7 @@ Bow class, good at targeting the backline. Inflicts DoTs and AoE of differing ph
 > - Bladed volley: hit all back line enemies for modest damage. Scales with speed. Slash damage instead of piercing. 
 > - Isolate Prey: Target weak links in the enemies lines. Moderate piercing damage that scales with SPD. Deal bonus damage for each status ailment on target.  
 > - Plate Crusher: Impact based shot with a moderate chance to reduce an enemies DEF. 
-> Augments:
+> Augments:  
 > - Unfettered Beast: Increase EVD, SPD, and STR proportionally to the number of incapacitated party members. 75% increase for each.
 > - Patient Huntress: Poison and Burn status effects deal 2x damage.  
 
