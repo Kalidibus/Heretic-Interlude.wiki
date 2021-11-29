@@ -132,10 +132,12 @@ Steady Elemental focused damage. Better sustain than Summoner.
 > - Infernal Storm: Infernal attack with moderate damage (enemy line)  
 > - Levin Bolt: Lightning attack with good damage (single target)  
 > - Levin Storm: Lightning attack with moderate damage (enemy line)  
+> - Overcharge: Annihilation: three part attack effecting all enemy units, dealing Levin, Deep, and Infernal damage. 
 >  
 > Augments:  
 > - Traitors Gate: Forbidden Gate can be applied to allied units.  
 > - Elemental Tempest (element): Upgrades the associated Storm ability to Tempest. Hits all enemies instead of one line.  
+> - Ritual Caster: Repeated casting of the same elemental spells will buff the damage of each successive cast. After the third successive cast, the "Overcharge" state will be activated, allowing for the casting of Overcharge spells
 
 ### Hexer
 Focus on stacking Damage over time. Can inflict a variety of status ailments.
