@@ -45,17 +45,17 @@
 ~~- Implement the Fortress base class with skills up to level 25 (example only)~~  
 ~~- Finish character art for Fortress~~  
 
-### Milestone 8 - Fel Mage 
+### Milestone 8 - Fel Mage - DONE
 ~~- Implement the Fel Mage base class with skills up to level 25 (example only)~~  
 ~~- Implement working elemental resitances and assign a weak / strong element to each enemy~~  
-- Finish character art for Fel Made
+~~- Finish character art for Fel Made~~  
 
 ### Milestone 9 - Shade Hunter
-- Implement the Hunter base class with skills up to level 25 (example only)
+~~- Implement the Hunter base class with skills up to level 25 (example only)~~  
 - Finish character art for Shade Hunter  
 
 ### Milestone 10 - Forest Healer (healer)
-- Implement the Cleric base class with skills up to level 25 (example only)
+~~- Implement the Cleric base class with skills up to level 25 (example only)~~  
 - Finish character art for Forest Healer  
 
 ### Milestone 11 - Bastard Fist (melee DPS)
@@ -99,4 +99,5 @@
 
 ### Milestone 16 - Refinement
 - Update the row switch code to respect the characters original location in the line
+- Add some kind of effect or animation to procs (Ire, Combos, Overcharge, etc...)
 - Fix any bugs in the issue log
