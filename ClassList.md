@@ -215,7 +215,15 @@ Monk style class with good physical damage and party wide heals via chakra
 
 ## pDPS + Support
 ### Dancer
-Provides buffs with an emphasis on Defensive and HP recovery while also being capable of frontline damage
+Provides buffs with an emphasis on Offensive and HP recovery while also being capable of frontline damage
+> Main Stats: STR + FTH
+> Abilities:  
+> - Soothing Samba: Regen effect on party
+> - Raptor Waltz: STR up for party
+> - Invigorating Gilliame: SPD up for party
+> - Whirling Blades: slash damage to all frontline
+> - Dance Partner: select one party member. Dancer will attack any unit that party member attacks. If AoE, will attack first enemy only. 
+
 
 ## mDPS + Healer 
 ### Red Mage
