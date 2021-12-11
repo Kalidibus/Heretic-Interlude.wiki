@@ -1,0 +1,4 @@
+- labyrinth exploration. Keys, doors, teleport pads etc. Goal is finding treasure chests and latent lamentations.
+- wandering bosses
+- npcs about
+- ruins acquired via some kind of mini game? Maybe a dps check on an enemy and more damage = better drop? 
