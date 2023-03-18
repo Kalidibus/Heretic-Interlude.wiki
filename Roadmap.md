@@ -71,33 +71,12 @@
 ~~- Change to team turn based, and not one at a time combat.~~  
 ~~- Fix Stun not working~~  
 
-### Milestone 14 - Major GUI update
-- Make GUI theme and splash art load in:  
-    ~~- Sketch out everythings final location, if different from EO~~  
-    - Pick fonts  
-    ~~- Design theme box for characters~~  
-    ~~- Design HP / MP bars~~  
-    - Design enemy labels and ~~HP bars~~  
-    - Design buttons for turn actions  
-    - Design skill selection boxes  
-    - Design target arrow and code it  
-    ~~- Have character splash art appear on their turn~~  
-    - have some indication and timing for movement and damage of target/attacker respectively.  
-    - Design and code Dialogue box 
+### Milestone 14 - DONE
+~~- Create Dungeon scene and ability to move around it~~
+~~- Create ability to create tiles based on tilemap and have diffrent meshes load in~~
+~~- RNG battles~~
 
 ### Milestone 15
-- Decide on 2D / 3D for overworld
-- Implement a small basic room scene
-- One location can be interacted with to start battle scene
-- Win/Lose returns you to the small basic room
-- One other location can be interacted with to change party composition
-
-### Milestone 15
-- Implement loot
-- Implement saved status of loot
-- Implement another location in small room with potions and bombs that can be purchased
-
-### Milestone 16 - Refinement
-- Update the row switch code to respect the characters original location in the line
-- Add some kind of effect or animation to procs (Ire, Combos, Overcharge, etc...)
-- Fix any bugs in the issue log
+- Implement a save system for characters and party composition.
+- Implement an Inventory
+- All of the above should be made to be persistent in between loads
