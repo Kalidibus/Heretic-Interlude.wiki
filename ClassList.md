@@ -47,6 +47,22 @@ Heavy focus on physical mitigation for self and for the team. A classic meatshie
 
 ### Illusionist 
 Backline tank with heavy focus on magical mitigation. Provides evasion bonus to whole team.
+> Main Stats: MP, INT, EVD  
+> Abilities:  
+> - Cold Mist: Sharply increases EVD of party for 1 turn.
+> - Horrifying Gaze: Sharply increase own EVD for 3 turns.
+> - Shapes in the Fog: Any time a party member dodges an attack there is a 25% chance to counter attack
+> - Taunting Form: Significantly increases likelihood of being targeted by enemies for the next few turns 
+> - Fel Pursuit: Counter attacks now deal bonus Fel damage. 
+> - Erde Pursuit: Counter attacks now deal bonus Erde damage.
+> - Ocular Flash: Inflict Blindness on one enemy with a fair chance.
+> - Broad Flash: Inflict Blindness on all enemies with a low chance.
+> - Accumulate Deceit: (Passive) gain 1 "Deceit" when dodging an attack.
+> - Liar's Fog: Cost 5 Deceit. A powerful attack dealing significant damage to all enemies, and inflicting Blindness.
+
+> Augments:  
+> - Auto-Taunt: (Passive) Taunting Form is used at start of combat before first turn order. 
+> - Mist Form: (Passive) EVD increases sharply. Any abilities that increase EVD are more effective.
 
 ### Strategist
 Backline tank that provides defensive buffs to party. Uses cover for mitigation. 
