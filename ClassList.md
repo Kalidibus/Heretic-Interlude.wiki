@@ -161,9 +161,9 @@ Focus on stacking Damage over time. Can inflict a variety of status ailments.
 Front line mage with high defensive stats. Good at frontline AoE damage.
 
 ## Healer
-### Scholar
+### Warder
 Shield based healer
-### Forest Healer
+### Erde Cleric
 Pure heavy healer
 ### Cultist
 Eldritch worshipper who heals from the front line. Attacks front line enemies to generate AoE party heals. 
@@ -173,7 +173,7 @@ Can create healing items. Uses items with greater effectiveness.
 ## Support
 ### Bard
 Provides buffs with an emphasis on Offensive and MP recovery
-### Assistant
+### Maid
 Provides stronger buffs to specific units instead of full party
 ### Poisoner 
 Offensive equivalent to the Alchemist. Can create various debilitating potions and use them with greater effectiveness. 
