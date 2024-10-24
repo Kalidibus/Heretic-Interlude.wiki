@@ -204,7 +204,7 @@ Comes blank with no abilities but can accept any classes abilities.
 
 # Hybrid Classes
 ## Tank + pDPS
-### Berserker
+### Hate Warden
 Can take high amounts of damage. Damage taken provides a bonus to next attack damage. 
 
 ## Tank + mDPS
