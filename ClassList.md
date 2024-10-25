@@ -98,13 +98,15 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 
 
 ### Samurai
-Weeb aesthetic. High single target physical damage
+Weeb aesthetic. High single target physical damage (good terms here: https://ejmas.com/tin/tinart_glossary_1001.htm)
 > Main Stats: SPD, DEX
 > Abilities:  
+> - Hajime no Soho: Marks a target. Next strike from Samurai to the target will deal 50% more damage.
 > - Noto: Sheaths blade and prepares for next strike.
-> - Nukitsuke: Combo - [Noto] - Rapid strike with high damage. High speed modifier.
+> - Zanshin: Combo - [Noto]/[Zanshin] - Increase Damage multiplier of next Kiritsuke, however if hit this turn, take 2x damage.
+> - Kiritsuke: Combo - [Noto]/[Zanshin] - A Lightning quick finishing strike with massive damage. High speed modifier.
 > - Isshin: (Passive) - This class receives a stat multiplier for each empty space in the party.
-
+> - Owari no Soho: Combo - [Kiritsuke] - Deals massive Levin damage based on the last damage the Samurai did to that enemy. Can only be used when enemy is marked by Hajime no Soho. Samurai becomes unable to act next two turns. 
 
 > Abilities:  
 > - Challenger: Single target slashing attack. Deals damage proportional to STR and the number of buffs on an enemy. 
