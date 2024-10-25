@@ -92,7 +92,7 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 > - Sheer Grit: self heal a percentage of HP   
 > - Footwork (Passive): Evasion further scales with Speed stat.
 > Augments:  
-> - Counter Crush: Evading an attack upgrades the combo count
+> - Counter Crush (Passive): Evading an attack upgrades the combo count
 
 
 
@@ -102,14 +102,18 @@ Weeb aesthetic. High single target physical damage (good terms here: https://ejm
 > Main Stats: SPD, DEX
 > Abilities:  
 > - Hajime no Soho: Marks a target. Next strike from Samurai to the target will deal 50% more damage.
+> - Raikouzatsu: Levin damage to a ranged target.
 > - Noto: Sheaths blade and prepares for next strike.
 > - Zanshin: Combo - [Noto]/[Zanshin] - Increase Damage multiplier of next Kiritsuke, however if hit this turn, take 2x damage.
 > - Kiritsuke: Combo - [Noto]/[Zanshin] - A Lightning quick finishing strike with massive damage. High speed modifier.
-> - Isshin: (Passive) - This class receives a stat multiplier for each empty space in the party.
 > - Owari no Soho: Combo - [Kiritsuke] - Deals massive Levin damage based on the last damage the Samurai did to that enemy. Can only be used when enemy is marked by Hajime no Soho. Samurai becomes unable to act next two turns. 
 
-> Abilities:  
-> - Challenger: Single target slashing attack. Deals damage proportional to STR and the number of buffs on an enemy. 
+> Augments:  
+> - TBD (Passive): Damage is buffed proportional to STR and the number of buffs on an enemy. 
+> - TBD (Passive): This class receives a stat multiplier for each empty space in the party.
+> - TBD (Passive): Kiritsuke deals less damage, but is now AoE.
+> - TBD (Passive): Owari no Soho deals less damage, but is now AoE. 
+
 
 ### Reaper
 Focus on DoTs and status ailments. Targets both front and backline.
