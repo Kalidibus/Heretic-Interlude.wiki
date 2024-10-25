@@ -99,6 +99,12 @@ STR style aesthetic. High physical damage with very little utility. Good at hitt
 
 ### Samurai
 Weeb aesthetic. High single target physical damage
+> Main Stats: SPD, DEX
+> Abilities:  
+> - Noto: Sheaths blade and prepares for next strike.
+> - Nukitsuke: Combo - [Noto] - Rapid strike with high damage. High speed modifier.
+> - Isshin: (Passive) - This class receives a stat multiplier for each empty space in the party.
+
 
 > Abilities:  
 > - Challenger: Single target slashing attack. Deals damage proportional to STR and the number of buffs on an enemy. 
