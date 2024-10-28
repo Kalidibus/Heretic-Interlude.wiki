@@ -50,24 +50,23 @@
 ~~- Implement working elemental resitances and assign a weak / strong element to each enemy~~  
 ~~- Finish character art for Fel Made~~  
 
-### Milestone 9 - Shade Hunter
+### Milestone 9 - Shade Hunter - DONE  
 ~~- Implement the Hunter base class with skills up to level 25 (example only)~~  
-- Finish character art for Shade Hunter  
 
-### Milestone 10 - Forest Healer (healer)
+
+### Milestone 10 - Forest Healer (healer) - DONE  
 ~~- Implement the Cleric base class with skills up to level 25 (example only)~~  
-- Finish character art for Forest Healer  
 
-### Milestone 11 - Bastard Fist (melee DPS)
-~~- Implement the Bard base class with skills up to level 25 (example only)~~
-- Finish character art for Bastard Fist  
+
+### Milestone 11 - Bastard Fist (melee DPS) - DONE  
+~~- Implement the Bastard Fist base class with skills up to level 25 (example only)~~
+
 
 ### Milestone 12 - Enemies
 - Finish abilities for 4 enemies (Kobold, Ratkin, Raklak, and _____)  
-- Finish enemy art for the above enemies  
+- Basic enemy art for the above enemies  
 
-### Milestone 13
-- Implement a pause menu and save / load  
+### Milestone 13 - DONE  
 ~~- Change to team turn based, and not one at a time combat.~~  
 ~~- Fix Stun not working~~  
 
@@ -76,7 +75,24 @@
 ~~- Create ability to create tiles based on tilemap and have diffrent meshes load in~~
 ~~- RNG battles~~
 
-### Milestone 15
-- Implement a save system for characters and party composition.
-- Implement an Inventory
-- All of the above should be made to be persistent in between loads
+### Milestone 15 - DONE
+~~ - Implement a save system for characters and party composition. ~~
+~~ - Implement a basic Inventory ~~
+~~ - Save / Load is persistant between games ~~
+
+### Milestone 16 - DONE
+~~ - Implement basic character creation ~~
+~~ - Player party is now dynamically created each launch, and no longer a static object. ~~
+
+### Milestone 17
+- Ensure combat points to individual unit stats, and not the classes static stats.
+- Clean up the class / entity files
+- Implement a basic "level up" system with stat increases
+
+### Milestone 18
+- Implement loot from fights
+- Update Character create screen to cost loot to hire a new unit. 
+- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.
+
+### Milestone 19
+- Update level up system to include Abilities. 
