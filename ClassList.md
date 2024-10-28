@@ -169,8 +169,25 @@ Steady Elemental focused damage. Better sustain than Summoner.
 
 ### Hexer
 Focus on stacking Damage over time. Can inflict a variety of status ailments.
+
 ### War-Mage
-Front line mage with high defensive stats. Good at frontline AoE damage.
+Front line mage with high defensive stats. Good at frontline AoE damage. Inflicting Infernal and Levin Damage grants "Overheat". Highly useful for fighting large numbers of enemies, but less effective against single units. 
+> Main Stats: INT, STR, HP 
+> Abilities:  
+> - Ventilate: High Infernal damage to all front-line enemies.
+> - Decimate: High Levin damage to all front-line enemies.
+> - High Impact: High Impact damage to one front-line enemy.
+> - Bolt: Medium Levin damage to one back-line enemy.
+> - Fireball: Medium Infernal damage to one back-line enemy.
+> - Hell Engine: Enemies attacking the parties front-line will take fire damage.
+> - Counter Crush: Takes Defensive stance. If attacked this turn, counter with massive Infernal and Impact damage.
+> - Overheat: (Passive) gain 1 "Heat Charge" when War Mage deals Levin or Infernal damage to enemies.
+> - Detonation: Cost 8 Heat Charge. Deal massive Infernal and Levin damage to all enemies.
+> - Stoneskin: Raise DEF / RES for self for 5 turns
+> 
+> Augments:
+> - Auto-Stoneskin: Automatically apply Stoneskin at start of combat.
+> - Stand the Line: Counter Crush can now be used on any front-line unit in the party. War Mage will take their damage instead and use the counter attack like normal.
 
 ## Healer
 ### Warder
