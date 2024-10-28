@@ -70,29 +70,29 @@
 ~~- Change to team turn based, and not one at a time combat.~~  
 ~~- Fix Stun not working~~  
 
-### Milestone 14 - DONE
-~~- Create Dungeon scene and ability to move around it~~
-~~- Create ability to create tiles based on tilemap and have diffrent meshes load in~~
+### Milestone 14 - DONE  
+~~- Create Dungeon scene and ability to move around it~~  
+~~- Create ability to create tiles based on tilemap and have diffrent meshes load in~~  
 ~~- RNG battles~~
 
-### Milestone 15 - DONE
-~~ - Implement a save system for characters and party composition. ~~
-~~ - Implement a basic Inventory ~~
-~~ - Save / Load is persistant between games ~~
+### Milestone 15 - DONE  
+~~- Implement a save system for characters and party composition.~~  
+~~- Implement a basic Inventory~~  
+~~- Save / Load is persistant between games~~  
 
-### Milestone 16 - DONE
-~~ - Implement basic character creation ~~
-~~ - Player party is now dynamically created each launch, and no longer a static object. ~~
+### Milestone 16 - DONE  
+~~- Implement basic character creation~~  
+~~- Player party is now dynamically created each launch, and no longer a static object.~~  
 
-### Milestone 17
-- Ensure combat points to individual unit stats, and not the classes static stats.
-- Clean up the class / entity files
-- Implement a basic "level up" system with stat increases
+### Milestone 17  
+- Ensure combat points to individual unit stats, and not the classes static stats.  
+- Clean up the class / entity files  
+- Implement a basic "level up" system with stat increases  
 
-### Milestone 18
-- Implement loot from fights
-- Update Character create screen to cost loot to hire a new unit. 
-- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.
+### Milestone 18  
+- Implement loot from fights  
+- Update Character create screen to cost loot to hire a new unit.  
+- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.  
 
-### Milestone 19
-- Update level up system to include Abilities. 
+### Milestone 19  
+- Update level up system to include Abilities.   
