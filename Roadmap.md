@@ -112,3 +112,18 @@
 ### Milestone 22 - Augments Update  
 - Create a "Augment Equip" screen. 8 Slots like Warframe.
 - Create 1-2 basic Augments that enemies drop. 
+
+### Milestone 23 - Mission Select Update
+- Create a basic screen for Mission Select. 
+- Create a way to leave the Mission. ("Win" condition). 
+- Create a "Mission Rewards" screen for end of each run.
+
+### Milestone 24 - UI Update  
+- Start making the UI look ok. Asset applying and creation
+
+### Milestone 25 - Combat FX  
+- Add Combat FX to attacks 
+
+### Milestone 25 - Sound FX
+- Add Sound FX to buttons, selections, attacks
+- Add basic music tracks to levels and combat
