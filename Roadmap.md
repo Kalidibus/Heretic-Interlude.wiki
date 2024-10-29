@@ -91,8 +91,9 @@
 
 ### Milestone 18  
 - Implement loot from fights  
-- Update Character create screen to cost loot to hire a new unit.  
-- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.  
+- Create Character unlock screen. Uses loot to unlock char, and have them now be an option on Character create.
+- Update Character create screen to cost gold to hire a new unit, and only unlocked classes are selectable.
+~~- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.~~ DONE  
 
 ### Milestone 19  
 - Update level up system to include Abilities.   
