@@ -103,3 +103,12 @@
 - Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")
 - Update UI elements if needed to fit within above settings
 - Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)
+
+### Milestone 21 - Gear Update  
+- Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  
+- Create a basic "Gear Crafting" menu that will add items into inventory.  
+- Create some Gear items dropped rarely by mobs.
+
+### Milestone 22 - Augments Update  
+- Create a "Augment Equip" screen. 8 Slots like Warframe.
+- Create 1-2 basic Augments that enemies drop. 
