@@ -80,25 +80,26 @@
 ~~- Implement a basic Inventory~~  
 ~~- Save / Load is persistant between games~~  
 
-### Milestone 16 - DONE  
+### Milestone 16 - Character Creation Update - DONE  
 ~~- Implement basic character creation~~  
 ~~- Player party is now dynamically created each launch, and no longer a static object.~~  
 
-### Milestone 17  
+### Milestone 17 - True Party Members in Combat Update  
 - Ensure combat points to individual unit stats, and not the classes static stats.  
 - Clean up the class / entity files  
 - Implement a basic "level up" system with stat increases  
 
-### Milestone 18  
+### Milestone 18 - Loot and Character Unlocks Update  
 - Implement loot from fights  
 - Create Character unlock screen. Uses loot to unlock char, and have them now be an option on Character create.
-- Update Character create screen to cost gold to hire a new unit, and only unlocked classes are selectable.
+- Update Character create screen to cost gold to hire a new unit, and only unlocked classes are selectable.  
 ~~- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.~~ DONE  
 
-### Milestone 19  
+### Milestone 19 - Abilities and Ability Unlock Update  
 - Update level up system to include Abilities.   
+- Create Ability learning screen.  
 
-### Milestone 20
+### Milestone 20 - Display and Controller Update
 - Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")
 - Update UI elements if needed to fit within above settings
 - Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)
