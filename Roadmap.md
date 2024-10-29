@@ -96,3 +96,8 @@
 
 ### Milestone 19  
 - Update level up system to include Abilities.   
+
+### Milestone 20
+- Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")
+- Update UI elements if needed to fit within above settings
+- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)
