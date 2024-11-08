@@ -84,9 +84,9 @@
 ~~- Implement basic character creation~~  
 ~~- Player party is now dynamically created each launch, and no longer a static object.~~  
 
-### Milestone 17 - True Party Members in Combat Update  
-- Ensure combat points to individual unit stats, and not the classes static stats.  
-- Clean up the class / entity files  
+### Milestone 17 - True Party Members in Combat Update  - DONE
+~~- Ensure combat points to individual unit stats, and not the classes static stats.~~  
+~~- Clean up the class / entity files~~  
 ~~- Implement a basic "level up" system with stat increases~~  
 
 ### Milestone 18 - Loot and Character Unlocks Update  
