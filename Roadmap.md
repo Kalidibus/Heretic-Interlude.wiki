@@ -89,10 +89,10 @@
 ~~- Clean up the class / entity files~~  
 ~~- Implement a basic "level up" system with stat increases~~  
 
-### Milestone 18 - Loot and Character Unlocks Update  
+### Milestone 18 - Loot and Character Unlocks Update - DONE. 
 ~~- Implement loot from fights~~  
 ~~- Create Character unlock screen. Uses loot to unlock char, and have them now be an option on Character create.~~  
-- Update Character create screen to cost gold to hire a new unit, ~~and only unlocked classes are selectable.~~  
+~~- Update Character create screen to cost gold to hire a new unit, and only unlocked classes are selectable.~~  
 ~~- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.~~ DONE  
 
 ### Milestone 19 - Abilities and Ability Unlock Update  
