@@ -226,6 +226,8 @@ Can summon various undead as well as capturing souls of defeated enemies. The st
 Can summon various beasts as well as capturing live weakened enemies. The stronger the enemy the greater the risk of failure.
 ### Succubus
 Charms enemy units to attack their own allies instead.
+## Slaver
+Chain whip based class, and can capture weakened enemies. 
 
 ## Other
 ### Automation
@@ -253,6 +255,8 @@ Tanks and heals with white magic
 Can change the damage type applied to their sword to always target an enemies weaknesses
 ### Magik Archer
 Bow class with focus on magical damage instead of physical
+### Arsonist
+Ranged magic attacks, entirely physical and fire damage.
 
 ## pDPS + Healer
 ### Balancer
