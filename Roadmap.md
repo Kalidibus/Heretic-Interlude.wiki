@@ -97,12 +97,12 @@
 
 ### Milestone 19 - Abilities and Ability Unlock Update  
 - Update level up system to include Abilities.   
-- Create Ability learning screen.  
+~~- Create Ability learning screen.~~  
 
-### Milestone 20 - Display and Controller Update
-- Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")
-- Update UI elements if needed to fit within above settings
-- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)
+### Milestone 20 - Display and Controller Update - DONE
+~~- Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")~~
+~~- Update UI elements if needed to fit within above settings~~
+~~- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)~~
 
 ### Milestone 21 - Gear Update  
 - Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  
