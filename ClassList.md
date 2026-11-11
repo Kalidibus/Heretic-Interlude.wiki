@@ -284,4 +284,18 @@ Provides magick damage buffs to allies. Like giving flame arrows to a Ranger etc
 
 ## Healer + Support
 ### Fumemancer
-Uses invigorations to heal and buff allies.
+Uses smoke invigorations to heal and buff allies. Casting smoke magic creates coloured Cinders which can be combined to utilize new spells. Can collect smoke essences (cinders) from optional superbosses to unlock new powerful abilities.
+> Main Stats: INT + FTH
+> Abilities:  
+> - Cadmium Smoke: Crit Rate up for party (+1 Red Cinder)
+> - Alazarin Smoke: Status Chance rate up for party (+1 Red Cinder)
+> - Ochre Fog:  
+> - [Yellow] Fog : Medium heal on party + remove one status ailment
+> - Cerulian Mist: 
+> - [Blue] Mist:
+> - Orange Cinder
+> - Viridian Plume: Remove all negative status effects on allies. Apply regen to all allies.
+> - Purple Cinder: 
+> - Emancipation: (-1 Black Cinder) Remove all status effects on all enemies, and replace with stacks of poison. 
+> - Dissolution: (-2 Black Cinder) Remove all positive status effects on all enemies. Apply poison and blind to all enemies. 
+> - Annihilation: (-3 Black Cinder) Massive Damage to all enemies. Poison all enemies. Stun all enemies. Blind all enemies. Slow all enemies. 
