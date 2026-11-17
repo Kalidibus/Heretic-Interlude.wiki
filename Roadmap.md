@@ -108,6 +108,8 @@
 - Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  
 - Create a basic "Gear Crafting" menu that will add items into inventory.  
 - Create some Gear items dropped rarely by mobs.
+- Establish flexible system for gear to provide stat bonuses, unique passive, and unique skills
+- Have 8 ring slots. Rings will be equivalent to mods. 
 
 ### Milestone 22 - Augments Update  
 - Create a "Augment Equip" screen. 8 Slots like Warframe.
