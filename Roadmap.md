@@ -105,15 +105,26 @@
 ~~- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)~~
 
 ### Milestone 21 - Gear Update  
-- Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  
+~~- Implement flexible Item Resources to store and create items.~~
+- Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  Include space for 8 "Glory" slots. Glories will be equivalent to mods. Can provide stat bonuses / passives / unlock active skills. Consider how this fits into Stat Screen.
 - Create a basic "Gear Crafting" menu that will add items into inventory.  
 - Create some Gear items dropped rarely by mobs.
-- Establish flexible system for gear to provide stat bonuses, unique passive, and unique skills
-- Have 8 ring slots. Rings will be equivalent to mods. 
+- Establish flexible system for gear to provide stat bonuses (unique passive, and unique skills to be added later)
 
-### Milestone 22 - Augments Update  
-- Create a "Augment Equip" screen. 8 Slots like Warframe.
-- Create 1-2 basic Augments that enemies drop. 
+### Milestone 22 - Skills / Classes Revamp
+- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc. 
+- Update Classes to be Resources, which will seperate the majority of their items from the Skillbooks and make them editable in the Inspector for simplicity. Update how learned skills / skill levels are recorded and saved. 
+- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. 
+
+### Milestone 23 - Stat Screen Update
+- Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
+- Include linkage to equipment - either it's all on the same screen or just list or something. 
+- Include full character artwork on this screen. 
+
+### Milestone 22 - Glories Update  
+- Create 1-2 basic Glories that enemies drop. 
+- Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
+- 
 
 ### Milestone 23 - Mission Select Update
 - Create a basic screen for Mission Select. 
