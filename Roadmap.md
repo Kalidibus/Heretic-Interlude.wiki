@@ -96,7 +96,7 @@
 ~~- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.~~ DONE  
 
 ### Milestone 19 - Abilities and Ability Unlock Update  
-- Update level up system to include Abilities.   
+- Update level up system to include Abilities. (rather than learning abilities, let's just make it so that levelling gives skill points to spend  
 ~~- Create Ability learning screen.~~  
 
 ### Milestone 20 - Display and Controller Update - DONE
