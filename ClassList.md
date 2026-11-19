@@ -64,8 +64,22 @@ Backline tank with heavy focus on magical mitigation. Provides evasion bonus to 
 > - Auto-Taunt: (Passive) Taunting Form is used at start of combat before first turn order. 
 > - Mist Form: (Passive) EVD increases sharply. Any abilities that increase EVD are more effective.
 
-### Strategist
-Backline tank that provides defensive buffs to party. Uses cover for mitigation. 
+### Imperator
+> Main Stats: MP, SPD, ACC
+Backline tank that uses sacrificial cover for mitigation. Provides powerful damage prevention but many abilities debuff, or place risk upon allies. Bunker stats can be improved by upgrading the skill node - or through augments. 
+> - Entrench: Create 1 Bunker and Mark it. Reduce parties speed by 10%.
+> - Dark Dealings: Create 2 Bunkers and Mark them. Reduce parties HP by 33% of MaxHP. 
+> - Knee Breaker: Fire a debilitating shot that reduces an enemies SPD and DEX. 
+> - Center Mass: Fire a debilitating shot that reduces an enemies STR and ACC. 
+> - Cover Fire: Fire a volley of shots targeting the enemy front line. 
+> - Vious Oration: Regenerate all allies MP at the cost of 10% HP. 
+> - Scramble Vice: Sacrifice 1 Bunker to shield all allies for 80% DR one turn. 
+> - Demonic Strategem: Sacrifice all Bunkers. Target one Ally and Mark them. If that Ally is attacked in the next turn, all enemies take massive damage for each Bunker sacrificied. 
+
+Augments:
+> - Fortified Bunkers: (Passive) Bunkers have substantially more health
+> - Bladed Bunkers: (Passive) Bunkers damage enemies that attack them
+> - Resiliant Bunkers: (Passive) Bunkers have a slight chance to not be consumed after sacrificial skills are used. 
 
 ### Nemesis 
 Frontline tank with extremely high stats that takes all damage. 
