@@ -95,17 +95,13 @@
 ~~- Update Character create screen to cost gold to hire a new unit, and only unlocked classes are selectable.~~  
 ~~- Update Character create screen to include art, and a overview of the character. Scrollable list would be nice.~~ DONE  
 
-### Milestone 19 - Abilities and Ability Unlock Update  
-- Update level up system to include Abilities. (rather than learning abilities, let's just make it so that levelling gives skill points to spend  
-~~- Create Ability learning screen.~~  
-
 ### Milestone 20 - Display and Controller Update - DONE
 ~~- Update Display settings to restrict resizing to reasonable sizes only (" In project settings go to Display -> Window and everything you need is there. You can set Windowed, disable Resizable and set Stretch Mode to disabled.")~~
 ~~- Update UI elements if needed to fit within above settings~~
 ~~- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)~~
 
 ### Milestone 20.5 - Combat FX  - DONE
-~~ - Add Combat FX to attacks - system is in place, uses largely placeholder assets but it works.~~
+~~- Add Combat FX to attacks - system is in place, uses largely placeholder assets but it works.~~
 
 ### Milestone 20.6 - UI Update  
 ~~- Apply very basic theming to the UI so it's kind of less boring~~
@@ -115,12 +111,24 @@
 ~~- Make class abilities modular, to allow for any class to use them. Allows for cross classing in future, and more flexible ability / class interactions.~~
 ~~- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. Done - implemented the auras system and various checkpoints where ability auras are consulted for a broad range of possible effects!~~
 
+### Milestone 19 - Ability Unlock Update 
+~~- Create Ability learning screen.~~  
+- Ruinous Citrine - should be awarded on level up. 
+- Skill Trees should be updated, so that correct skill tree is loaded for each character
+- Indicate Character name on the skill tree screen so it's obvious who you're upgrading
+- Include UI and variables to allow for characters to have access to more than one skillbook. 
+- Fix skill tree bugs (crash on too many skills, red lines don't work properly)
+- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well. 
+
 ### Milestone 22 - Gear Update  
 ~~- Implement flexible Item Resources to store and create items.~~
 - Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  Include space for 8 "Glory" slots. Glories will be equivalent to mods. Can provide stat bonuses / passives / unlock active skills. Consider how this fits into Stat Screen.
 - Create a basic "Gear Crafting" menu that will add items into inventory.  
 - Create some Gear items dropped rarely by mobs.
 - Establish flexible system for gear to provide stat bonuses (unique passive, and unique skills to be added later)
+
+### Milestone 22.5 - Treasure Chests
+- Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
 
 ### Milestone 23 - Stat Screen Update
 - Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
