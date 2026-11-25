@@ -108,7 +108,7 @@
 ~~ - Add Combat FX to attacks - system is in place, uses largely placeholder assets but it works.~~
 
 ### Milestone 20.6 - UI Update  
-~~- Apply very basic theming to the UI so it's kind of less boring ~~
+~~- Apply very basic theming to the UI so it's kind of less boring~~
 
 ### Milestone 21 - Skills / Classes Revamp - DONE
 ~~- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc.~~ 
