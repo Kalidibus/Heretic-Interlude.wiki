@@ -181,8 +181,17 @@ Steady Elemental focused damage. Better sustain than Summoner.
 > - Elemental Tempest (element): Upgrades the associated Storm ability to Tempest. Hits all enemies instead of one line.  
 > - Ritual Caster: Repeated casting of the same elemental spells will buff the damage of each successive cast. After the third successive cast, the "Overcharge" state will be activated, allowing for the casting of Overcharge spells
 
-### Hexer
+### Ritualist
 Focus on stacking Damage over time. Can inflict a variety of status ailments.
+> Main Stats: FTH, DEX
+> Abilities:  
+> - Blood Surge: For next 3 turns, Bleed status effects will cause a Blood Surge hitting all enemies in the same line as the unit bleeding.
+> - Biolysis: Consume all stacks of poison on an enemy to deal all remaining damage at once.
+> - Mallachd: Attempt to curse all enemies. Apply weak damage over time to all enemies and decrease SPD and StatRES.
+> - Ùrnaigh: Attempt to bless all allies. Apply weak Regen to all allies and increase SPD and StatRES.
+> - Tuireadh (PASSIVE): On ally death, apply Poison to all enemies.
+> - Ritual Blade: Attack with your ritual weapon - Fel damage and attempting Bleeding.
+
 
 ### War-Mage
 Front line mage with high defensive stats. Good at frontline AoE damage. Inflicting Infernal and Levin Damage grants "Overheat". Highly useful for fighting large numbers of enemies, but less effective against single units. 
