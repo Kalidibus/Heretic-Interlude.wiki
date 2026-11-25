@@ -104,39 +104,49 @@
 ~~- Update UI elements if needed to fit within above settings~~
 ~~- Update controls so everything can work with controller (including on-screen keyboard - https://github.com/martinfuchs/Godot-Onscreen-Keyboard)~~
 
-### Milestone 21 - Gear Update  
+### Milestone 20.5 - Combat FX  - DONE
+~~ - Add Combat FX to attacks - system is in place, uses largely placeholder assets but it works.~~
+
+### Milestone 20.6 - UI Update  
+~~- Apply very basic theming to the UI so it's kind of less boring ~~
+
+### Milestone 21 - Skills / Classes Revamp - DONE
+~~- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc.~~ 
+~~- Make class abilities modular, to allow for any class to use them. Allows for cross classing in future, and more flexible ability / class interactions.~~
+~~- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. Done - implemented the auras system and various checkpoints where ability auras are consulted for a broad range of possible effects!~~
+
+### Milestone 22 - Gear Update  
 ~~- Implement flexible Item Resources to store and create items.~~
 - Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  Include space for 8 "Glory" slots. Glories will be equivalent to mods. Can provide stat bonuses / passives / unlock active skills. Consider how this fits into Stat Screen.
 - Create a basic "Gear Crafting" menu that will add items into inventory.  
 - Create some Gear items dropped rarely by mobs.
 - Establish flexible system for gear to provide stat bonuses (unique passive, and unique skills to be added later)
 
-### Milestone 22 - Skills / Classes Revamp
-- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc. 
-- Update Classes to be Resources, which will seperate the majority of their items from the Skillbooks and make them editable in the Inspector for simplicity. Update how learned skills / skill levels are recorded and saved. 
-- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. 
-
 ### Milestone 23 - Stat Screen Update
 - Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
 - Include linkage to equipment - either it's all on the same screen or just list or something. 
 - Include full character artwork on this screen. 
 
-### Milestone 22 - Glories Update  
-- Create 1-2 basic Glories that enemies drop. 
-- Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
-- 
-
-### Milestone 23 - Mission Select Update
+### Milestone 24 - Mission Select Update
 - Create a basic screen for Mission Select. 
 - Create a way to leave the Mission. ("Win" condition). 
 - Create a "Mission Rewards" screen for end of each run.
 
-### Milestone 24 - UI Update  
-- Start making the UI look ok. Asset applying and creation
+### Milestone 25 - Blacksmith Update
+- Create a shopkeeper asset (placeholder is fine)
+- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them
+- Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
+- Allow equipping completed items directly from the Shop
 
-### Milestone 25 - Combat FX  
-- Add Combat FX to attacks 
+### Milestone 26 - Inn Update
+- Create an innkeeper asset (placeholder is fine)
+- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian. 
+- Move skill learning here. 
 
-### Milestone 25 - Sound FX
+### Milestone 27 - Glories Update  
+- Create 1-2 basic Glories that enemies drop. 
+- Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
+
+### Milestone 28 - Sound FX
 - Add Sound FX to buttons, selections, attacks
 - Add basic music tracks to levels and combat
