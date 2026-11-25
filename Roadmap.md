@@ -103,7 +103,7 @@
 ### Milestone 20.5 - Combat FX  - DONE
 ~~- Add Combat FX to attacks - system is in place, uses largely placeholder assets but it works.~~
 
-### Milestone 20.6 - UI Update  
+### Milestone 20.6 - UI Update  - DONE
 ~~- Apply very basic theming to the UI so it's kind of less boring~~
 
 ### Milestone 21 - Skills / Classes Revamp - DONE
@@ -111,7 +111,7 @@
 ~~- Make class abilities modular, to allow for any class to use them. Allows for cross classing in future, and more flexible ability / class interactions.~~
 ~~- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. Done - implemented the auras system and various checkpoints where ability auras are consulted for a broad range of possible effects!~~
 
-### Milestone 19 - Ability Unlock Update 
+### Milestone 22 - Ability Unlock Update 
 ~~- Create Ability learning screen.~~  
 - Ruinous Citrine - should be awarded on level up. 
 - Skill Trees should be updated, so that correct skill tree is loaded for each character
@@ -146,10 +146,18 @@
 - Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
 - Allow equipping completed items directly from the Shop
 
+## Milestone 25.5 - Economy balancing
+- Balance drops from enemies based on what you can get from Blacksmith.
+- Bosses should drop blueprints for rare gear or glories. 
+
 ### Milestone 26 - Inn Update
 - Create an innkeeper asset (placeholder is fine)
 - Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian. 
 - Move skill learning here. 
+
+### Milestone 26.5 - MAW Update
+- Implement Boss "MAW Effigy". 
+- Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up.
 
 ### Milestone 27 - Glories Update  
 - Create 1-2 basic Glories that enemies drop. 
