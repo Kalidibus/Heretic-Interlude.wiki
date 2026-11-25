@@ -63,8 +63,8 @@
 
 
 ### Milestone 12 - Enemies
-- Finish abilities for 4 enemies (Kobold, Ratkin, Raklak, and _____)  
-- Basic enemy art for the above enemies  
+~~- Finish abilities for 3 enemies (Pylon, Brainrot, and Misalignment)~~
+~~- Basic enemy art for the above enemies~~  
 
 ### Milestone 13 - DONE  
 ~~- Change to team turn based, and not one at a time combat.~~  
