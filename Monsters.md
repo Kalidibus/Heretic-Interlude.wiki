@@ -5,7 +5,9 @@ Arid - Floor 1:
 - Stagecrusher - high offensive stats. Medium defensive stats. No notable abilities.
 
 First boss - MAW effigy
+
 Problem to solve: The MAW effigy deals relatively low direct damage, but will periodically target a specific unit and deal massive damage to them. First boss, so straightforward problem, just need a good mitigation strategy in place. Halfway through fight will summon Pylons, which increase risk as they can stun players and prevent mitigation or reviving. High HP pool. 
+
 Abilities:
 - Grind - MAW Effigy grinds it's teeth. Party defense is decreased.
 - Masticate - A minor attack. 
