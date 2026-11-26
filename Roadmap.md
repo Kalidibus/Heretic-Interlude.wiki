@@ -1,3 +1,65 @@
+# In Work
+### Milestone 22 - Ability Unlock Update 
+~~- Create Ability learning screen.~~  
+- Ruinous Citrine - should be awarded on level up. 
+- Skill Trees should be updated, so that correct skill tree is loaded for each character
+- Indicate Character name on the skill tree screen so it's obvious who you're upgrading
+- Include UI and variables to allow for characters to have access to more than one skillbook. 
+- Fix skill tree bugs (crash on too many skills, red lines don't work properly)
+- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well. 
+
+### Milestone 22 - Gear Update  
+~~- Implement flexible Item Resources to store and create items.~~
+~~- Create a "Gear" menu showing what's equipped~~
+- Include ability to equip gear from this menu, or from the inventory.
+- Create some Gear items dropped rarely by mobs.
+- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat
+- Add ability for equipped gear to enable skills.
+
+### Milestone 22.5 - Treasure Chests
+- Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
+
+### Milestone 23 - Stat Screen Update
+- Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
+- Include linkage to equipment - either it's all on the same screen or just list or something. 
+- Include full character artwork on this screen. 
+
+### Milestone 24 - Mission Select Update
+- Create a basic screen for Mission Select. 
+- Create a way to leave the Mission. ("Win" condition). 
+- Create a "Mission Rewards" screen for end of each run.
+
+### Milestone 25 - Blacksmith Update
+- Create a shopkeeper asset (placeholder is fine)
+- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them
+- Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
+- Allow equipping completed items directly from the Shop
+
+## Milestone 25.5 - Economy balancing
+- Balance drops from enemies based on what you can get from Blacksmith.
+- Bosses should drop blueprints for rare gear or glories. 
+
+### Milestone 26 - Inn Update
+- Create an innkeeper asset (placeholder is fine)
+- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian. 
+- Move skill learning here. 
+
+### Milestone 26.5 - MAW Update
+- Implement Boss "MAW Effigy". 
+- Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up.
+
+### Milestone 27 - Glories Update  
+- Create 1-2 basic Glories that enemies drop. 
+- Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
+
+### Milestone 28 - Sound FX
+- Add Sound FX to buttons, selections, attacks
+- Add basic music tracks to levels and combat
+
+
+
+***
+# Completed
 ### Milestone 1 - DONE
 ~~- Working Title Screen~~  
 ~~- Basic battle scene with 1 enemy and 1 player character~~  
@@ -110,60 +172,3 @@
 ~~- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc.~~ 
 ~~- Make class abilities modular, to allow for any class to use them. Allows for cross classing in future, and more flexible ability / class interactions.~~
 ~~- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. Done - implemented the auras system and various checkpoints where ability auras are consulted for a broad range of possible effects!~~
-
-### Milestone 22 - Ability Unlock Update 
-~~- Create Ability learning screen.~~  
-- Ruinous Citrine - should be awarded on level up. 
-- Skill Trees should be updated, so that correct skill tree is loaded for each character
-- Indicate Character name on the skill tree screen so it's obvious who you're upgrading
-- Include UI and variables to allow for characters to have access to more than one skillbook. 
-- Fix skill tree bugs (crash on too many skills, red lines don't work properly)
-- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well. 
-
-### Milestone 22 - Gear Update  
-~~- Implement flexible Item Resources to store and create items.~~
-~~- Create a "Gear" menu showing what's equipped~~
-- Include ability to equip gear from this menu, or from the inventory.
-- Create some Gear items dropped rarely by mobs.
-- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat
-- Add ability for equipped gear to enable skills.
-
-### Milestone 22.5 - Treasure Chests
-- Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
-
-### Milestone 23 - Stat Screen Update
-- Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
-- Include linkage to equipment - either it's all on the same screen or just list or something. 
-- Include full character artwork on this screen. 
-
-### Milestone 24 - Mission Select Update
-- Create a basic screen for Mission Select. 
-- Create a way to leave the Mission. ("Win" condition). 
-- Create a "Mission Rewards" screen for end of each run.
-
-### Milestone 25 - Blacksmith Update
-- Create a shopkeeper asset (placeholder is fine)
-- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them
-- Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
-- Allow equipping completed items directly from the Shop
-
-## Milestone 25.5 - Economy balancing
-- Balance drops from enemies based on what you can get from Blacksmith.
-- Bosses should drop blueprints for rare gear or glories. 
-
-### Milestone 26 - Inn Update
-- Create an innkeeper asset (placeholder is fine)
-- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian. 
-- Move skill learning here. 
-
-### Milestone 26.5 - MAW Update
-- Implement Boss "MAW Effigy". 
-- Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up.
-
-### Milestone 27 - Glories Update  
-- Create 1-2 basic Glories that enemies drop. 
-- Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
-
-### Milestone 28 - Sound FX
-- Add Sound FX to buttons, selections, attacks
-- Add basic music tracks to levels and combat
