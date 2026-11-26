@@ -20,7 +20,8 @@ Abilities:
 ### Common Enemies
 - Bile Riser - Low defense. Deep damage. 
 - Tide Churner - Moderate heals. Can change player rows. 
-- 
+- Wort - Attaches to a specific unit and drains HP from them every turn. 
+- Mawlusk - High threat. High damage high defenses. Vulnerable to dots. 
 
 ### Major Lamentation - BILE
 
