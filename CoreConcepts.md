@@ -1,6 +1,7 @@
 ### Gameplay
 - Lots of classes with appealing character art
 - Reward based - Warframe as a main example
+- New classes are gained by fighting Major Lamentations. Like in Warframe, they drop Reliquary Fragments that correspond to a specific class. (MAW drops fragments for the Bastard Fist class as a random example). 
 - Character building should be a main focus. Earn loot to build up characters and have them fit ideal party composition better
 - loot is used to upgrade abilities. So classes can be upgraded without being directly used. 
 - Hub that gets developed
@@ -13,7 +14,7 @@
 - Very easy to mod in new character art. Easy to mod in reskinned classes.
 
 ### Story
-- Narrated by Kalidibus in the events following the breaking of the 13th Wall. The party is a group of hunters tasked with hunting down and eliminating the denizens of the Sea of Revelations that flooded the Earth.
+- Narrated by Kalidibus in the events following the breaking of the 13th Wall. The player has been pulled into existance by her, created as a feeble being with the power to consume lamentations and steep it's strength in their blood. Through consuming, aquire Dregs and Reliquaries, which allow for the creation of Soldiers. Together with your Soldiers, hunt down the Major Lamentations of the Sea of Revelations that flooded the Earth, and become strong enough to kill the Perfect Celestial Nightmare and end the cascade. 
 - Sequel to Heretic and Prequel to Charydbis
 
 ### Other
