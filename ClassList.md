@@ -250,7 +250,16 @@ Can summon various beasts as well as capturing live weakened enemies. The strong
 ### Succubus
 Charms enemy units to attack their own allies instead.
 ## Slaver
-Chain whip based class, and can capture weakened enemies. 
+Chain whip based class, and can capture weakened enemies. Captured enemies slain in combat cannot be restored and are lost.
+Main stats: Str / Dex
+> - Enshackle - sharply reduce an enemies speed
+> - Chainlink Lash - strike that applies bleeding
+> - Dominate - if used when enemy HP < 10% there is a chance to capture the enemy and register it to the Slaver's horde.
+> - Slavers Brand - Mark target enemy and reduce their defenses by 10%
+> - Eminent Presence - Heal summons by 50%. Costs 10% of slavers HP.
+> - Thurible - debuff Slaver by 25%. Buff all summons by 20%.
+> - Open the Cage - Add one random summon from your arsenal to the party.
+> - Torment - deal damage to your summons to heal the party by 30%
 
 ## Other
 ### Automation
