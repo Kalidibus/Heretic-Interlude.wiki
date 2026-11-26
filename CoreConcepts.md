@@ -3,6 +3,11 @@
 - Reward based - Warframe as a main example
 - New classes are gained by fighting Major Lamentations. Like in Warframe, they drop Reliquary Fragments that correspond to a specific class. (MAW drops fragments for the Bastard Fist class as a random example). Also a cool opportunity to make monstrous interpretations of the classes without having to worry about them being appealing.
 - Character building should be a main focus. Earn loot to build up characters and have them fit ideal party composition better
+  - Leveling - normal through XP in combat. Awards stat increases based on level scaling. Will decrease gradually per floor until it effectively soft caps every 20 levels.
+  - Learning abilities - enemies and treasure chests will rarely award Ruinous Citrine which can be used to learn new skills. Leveling gives Ruinous Citrine as well.
+  - Cross-Classing - farming the content for the specific class can give skillbooks that allow additional characters to use that classes skills. Unlocking a skillbook costs -20 levels.
+  - Glories - Provide raw stat bonuses, passives, and exclusive skills. Can also adjust scaling to allow for additional builds. 
+  - Equipment - stats, and abilities occasionally.
 - loot is used to upgrade abilities. So classes can be upgraded without being directly used. 
 - Hub that gets developed
 - Selectable worlds (4 with different loot) and 1 endgame world
