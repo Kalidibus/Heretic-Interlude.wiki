@@ -35,7 +35,7 @@
 - Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
 - Allow equipping completed items directly from the Shop
 
-## Milestone 25.5 - Economy balancing
+### Milestone 25.5 - Economy balancing
 - Balance drops from enemies based on what you can get from Blacksmith.
 - Bosses should drop blueprints for rare gear or glories. 
 
