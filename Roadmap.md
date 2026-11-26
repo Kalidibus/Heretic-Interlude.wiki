@@ -122,10 +122,11 @@
 
 ### Milestone 22 - Gear Update  
 ~~- Implement flexible Item Resources to store and create items.~~
-- Create a "Gear" menu showing what's equipped and inventory to equip items. Look up examples don't wing it!  Include space for 8 "Glory" slots. Glories will be equivalent to mods. Can provide stat bonuses / passives / unlock active skills. Consider how this fits into Stat Screen.
-- Create a basic "Gear Crafting" menu that will add items into inventory.  
+~~- Create a "Gear" menu showing what's equipped~~
+- Include ability to equip gear from this menu, or from the inventory.
 - Create some Gear items dropped rarely by mobs.
-- Establish flexible system for gear to provide stat bonuses (unique passive, and unique skills to be added later)
+- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat
+- Add ability for equipped gear to enable skills.
 
 ### Milestone 22.5 - Treasure Chests
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
