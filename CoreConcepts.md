@@ -1,7 +1,7 @@
 ### Gameplay
 - Lots of classes with appealing character art
 - Reward based - Warframe as a main example
-- New classes are gained by fighting Major Lamentations. Like in Warframe, they drop Reliquary Fragments that correspond to a specific class. (MAW drops fragments for the Bastard Fist class as a random example). 
+- New classes are gained by fighting Major Lamentations. Like in Warframe, they drop Reliquary Fragments that correspond to a specific class. (MAW drops fragments for the Bastard Fist class as a random example). Also a cool opportunity to make monstrous interpretations of the classes without having to worry about them being appealing.
 - Character building should be a main focus. Earn loot to build up characters and have them fit ideal party composition better
 - loot is used to upgrade abilities. So classes can be upgraded without being directly used. 
 - Hub that gets developed
