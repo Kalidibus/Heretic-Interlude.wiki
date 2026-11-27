@@ -7,17 +7,12 @@
 ~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~
 - Add ability for equipped gear to enable skills.
 
-### Milestone 23 - Stat Screen Update
-- Implement a stat screen for characters current stats. Indicate base vs added stats from gear vs added stats from passives.
-- Include linkage to equipment - either it's all on the same screen or just list or something. 
-- Include full character artwork on this screen. 
-
 ### Milestone 23 - Ability Unlock Update 
 ~~- Create Ability learning screen.~~  
 - Ruinous Citrine - should be awarded on level up. 
-- Skill Trees should be updated, so that correct skill tree is loaded for each character
-- Indicate Character name on the skill tree screen so it's obvious who you're upgrading
-- Include UI and variables to allow for characters to have access to more than one skillbook. 
+~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~
+~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~
+~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~ 
 - Fix skill tree bugs (crash on too many skills, red lines don't work properly)
 - Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well. 
 
