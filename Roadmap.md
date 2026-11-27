@@ -2,9 +2,9 @@
 ### Milestone 22 - Gear Update  
 ~~- Implement flexible Item Resources to store and create items.~~
 ~~- Create a "Gear" menu showing what's equipped~~
-- Include ability to equip gear from this menu, or from the inventory.
+- Include ability to equip / unequip gear from this menu, or from the inventory.
 - Create some Gear items dropped rarely by mobs.
-- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat
+~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~
 - Add ability for equipped gear to enable skills.
 
 ### Milestone 23 - Stat Screen Update
