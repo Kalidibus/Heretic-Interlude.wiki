@@ -2,19 +2,19 @@
 ### Milestone 22 - Gear Update  
 ~~- Implement flexible Item Resources to store and create items.~~  
 ~~- Create a "Gear" menu showing what's equipped~~  
-- Include ability to equip / unequip gear from this menu, or from the inventory.  
-- Create some Gear items dropped rarely by mobs.  
 ~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~  
 ~~- Add ability for equipped gear to enable skills.~~  
+- Include ability to equip / unequip gear from this menu, or from the inventory.  
+- Create some Gear items dropped rarely by mobs.  
 
-### Milestone 23 - Ability Unlock Update 
+### Milestone 23 - Ability Unlock Update  
 ~~- Create Ability learning screen.~~  
-- Ruinous Citrine - should be awarded on level up. 
-~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~
-~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~
-~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~ 
-- Fix skill tree bugs (crash on too many skills, red lines don't work properly)
-- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well. 
+~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~  
+~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~  
+~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~   
+- Ruinous Citrine - should be awarded on level up.   
+- Fix skill tree bugs (crash on too many skills, red lines don't work properly)  
+- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.   
 
 ### Milestone 23.5 - Treasure Chests
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
