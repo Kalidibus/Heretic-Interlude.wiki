@@ -5,7 +5,7 @@
 ~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~  
 ~~- Add ability for equipped gear to enable skills.~~  
 ~~- Create some Gear items dropped rarely by mobs.~~  
-- Include ability to equip / unequip gear from this menu, or from the inventory.  
+~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
  
 
 ### Milestone 23 - Ability Unlock Update  
