@@ -1,24 +1,21 @@
 # In Work  
-### Milestone 22 - Gear Update  
-~~- Implement flexible Item Resources to store and create items.~~  
-~~- Create a "Gear" menu showing what's equipped~~  
-~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~  
-~~- Add ability for equipped gear to enable skills.~~  
-~~- Create some Gear items dropped rarely by mobs.~~  
-~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
- 
 
 ### Milestone 23 - Ability Unlock Update  
 ~~- Create Ability learning screen.~~  
 ~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~  
 ~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~  
-~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~   
-- Ruinous Citrine - should be awarded on level up.   
+~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~    
 - Fix skill tree bugs (crash on too many skills, red lines don't work properly)  
 - Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.   
+- Finish porting remaining core 5 class skills over to new system
+- Implement level / path restrictions for learning skills. (can be built into the .tres)
+- Implement "scales with" stat in skill files
+- Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions.
 
-### Milestone 23.5 - Treasure Chests
-- Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
+### Milestone 23.5 - Level up improvements
+- Ruinous Citrine - should be awarded on level up.  
+- Stat scaling should be used to determine stat increases each level. 
+- level should be saved and restored with save files.
 
 ### Milestone 24 - Mission Select Update
 - Create a basic screen for Mission Select. 
@@ -31,7 +28,8 @@
 - Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
 - Allow equipping completed items directly from the Shop
 
-### Milestone 25.5 - Economy balancing
+### Milestone 25.5 - Economy balancing and Treasure Chests
+- Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
 - Balance drops from enemies based on what you can get from Blacksmith.
 - Bosses should drop blueprints for rare gear or glories. 
 
@@ -168,3 +166,11 @@
 ~~- Implement Skills as Resources, and Skill actions within "Skillbooks". Skillbooks can be the jobs original script, and new ones can be added as needed for categories like items / passives / active skills from glories etc.~~ 
 ~~- Make class abilities modular, to allow for any class to use them. Allows for cross classing in future, and more flexible ability / class interactions.~~
 ~~- Update combat to be significantly more flexible. Current system is biggest problem with the game right now, where all skills / passives need to be coded very deliberately and it will quickly get out of control. Done - implemented the auras system and various checkpoints where ability auras are consulted for a broad range of possible effects!~~
+
+### Milestone 22 - Gear Update - DONE  
+~~- Implement flexible Item Resources to store and create items.~~  
+~~- Create a "Gear" menu showing what's equipped~~  
+~~- Establish flexible system for gear to provide stat bonuses and ensure it's reflected in Combat~~  
+~~- Add ability for equipped gear to enable skills.~~  
+~~- Create some Gear items dropped rarely by mobs.~~  
+~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
