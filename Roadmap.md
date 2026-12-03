@@ -7,24 +7,19 @@
 ~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~    
 - Fix skill tree bugs (crash on too many skills, red lines don't work properly)  
 - Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.   
-- Finish porting remaining core 5 class skills over to new system
+~~- Finish porting remaining core 5 class skills over to new system~~   
 - Implement level / path restrictions for learning skills. (can be built into the .tres)
-- Implement "scales with" stat in skill files
+~~- Implement "scales with" stat in skill files~~  
 - Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions.
-
-### Milestone 23.5 - Level up improvements
-- Ruinous Citrine - should be awarded on level up.  
-- Stat scaling should be used to determine stat increases each level. 
-- level should be saved and restored with save files.
 
 ### Milestone 24 - Mission Select Update
 - Create a basic screen for Mission Select. 
 - Create a way to leave the Mission. ("Win" condition). 
-- Create a "Mission Rewards" screen for end of each run.
+~~- Create a "Mission Rewards" screen for end of each run.~~  
 
 ### Milestone 25 - Blacksmith Update
-- Create a shopkeeper asset (placeholder is fine)
-- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them
+~~- Create a shopkeeper asset (placeholder is fine)~~  
+~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
 - Create timer system for Rare and Legendary items, indicating that they will require missions to be completed before they can be retrieved. 
 - Allow equipping completed items directly from the Shop
 
