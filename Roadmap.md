@@ -18,6 +18,8 @@
 - Create a basic screen for Mission Select. 
 - Create a way to leave the Mission. ("Win" condition). 
 
+### Milestone 24.5 - Level up Visibility
+- Update the end of mission screen to include XP gain animations for whole party.
 
 ### Milestone 25 - Blacksmith Update
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
