@@ -31,11 +31,6 @@
 - Balance drops from enemies based on what you can get from Blacksmith.
 - Bosses should drop blueprints for rare gear or glories. 
 
-### Milestone 26 - Inn Update
-- Create an innkeeper asset (placeholder is fine)
-- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian. 
-- Move skill learning here. 
-
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
 - Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up.
@@ -172,3 +167,8 @@
 ~~- Add ability for equipped gear to enable skills.~~  
 ~~- Create some Gear items dropped rarely by mobs.~~  
 ~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
+
+
+### Milestone 26 - Inn Update - DONE
+~~- Create an innkeeper asset (placeholder is fine)~~
+~~- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian.~~ 
