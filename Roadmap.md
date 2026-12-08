@@ -35,6 +35,7 @@
 ### Milestone 27 - Glories Update  
 - Create 1-2 basic Glories that enemies drop. 
 - Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
+- Implement a consumable item that can be used to unlock a Glory slot for a character (start with 1- max 8?)
 
 ### Milestone 28 - Sound FX
 - Add Sound FX to buttons, selections, attacks
