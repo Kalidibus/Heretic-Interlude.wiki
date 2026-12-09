@@ -12,12 +12,6 @@
 - Implement level / path restrictions for learning skills. (can be built into the .tres)
 - Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions.
 
-### Milestone 24 - Mission Select Update
-~~- Create a "Mission Rewards" screen for end of each battle.~~  
-- Create a final mission rewards screen on completing a mission with a summary of everything done.
-- Create a basic screen for Mission Select. 
-- Create a way to leave the Mission. ("Win" condition). 
-
 ### Milestone 25 - Blacksmith Update
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
 ~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
@@ -165,6 +159,12 @@
 ~~- Add ability for equipped gear to enable skills.~~  
 ~~- Create some Gear items dropped rarely by mobs.~~  
 ~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
+
+### Milestone 24 - Mission Select Update - DONE
+~~- Create a "Mission Rewards" screen for end of each battle.~~  
+~~- Create a final mission rewards screen on completing a mission with a summary of everything done.~~  
+~~- Create a basic screen for Mission Select~~  
+~~- Create a way to leave the Mission. ("Win" condition).~~ 
 
 ### Milestone 24.5 - Level up Visibility - DONE
 ~~- Update the end of mission screen to include XP gain animations for whole party.~~
