@@ -17,10 +17,12 @@
 ~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
 - Allow equipping completed items directly from the Shop
 
-### Milestone 25.5 - Economy balancing and Treasure Chests
+### Milestone 25.5 - Dungeon Crawling update
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
-- Balance drops from enemies based on what you can get from Blacksmith.
-- Bosses should drop blueprints for rare gear or glories. 
+- make smaller packs visible on the world map and have them wander slowly. Colour code by relative level like in labyrinth games.
+- enable more than one map layout.
+- add an exit method that isn't the pause menu.
+
 
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
@@ -159,6 +161,9 @@
 ~~- Add ability for equipped gear to enable skills.~~  
 ~~- Create some Gear items dropped rarely by mobs.~~  
 ~~- Include ability to equip / unequip gear from this menu, or from the inventory.~~ 
+~~- Balance drops from enemies based on what you can get from Blacksmith.~~
+~~- Bosses should drop blueprints for rare gear or glories~~
+
 
 ### Milestone 24 - Mission Select Update - DONE
 ~~- Create a "Mission Rewards" screen for end of each battle.~~  
