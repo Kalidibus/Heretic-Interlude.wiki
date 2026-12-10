@@ -35,6 +35,7 @@
 - Fix cutoff in battlelog
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
 - add camera movement for selecting a target and remove the target list, so its a proper pointer.
+- fix whatever is causing xp to fail to apply sometimes around lv 2.
 
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
@@ -44,6 +45,12 @@
 - Create 1-2 basic Glories that enemies drop. 
 - Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
 - Implement a consumable item that can be used to unlock a Glory slot for a character (start with 1- max 8?)
+
+## Milestone 28 - First start
+- have a flag in Globals which toggles on / off first start for testing
+- when flag is on play "MADE WITH HATE" intro splash screen, and black screen with the intro story.
+- in either case have dregs in starting inventory to build first party.
+- gray out non-guild buttons on first start
 
 ### Milestone 28 - Sound FX
 - Add Sound FX to buttons, selections, attacks
