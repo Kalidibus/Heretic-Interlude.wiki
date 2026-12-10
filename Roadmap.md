@@ -16,6 +16,9 @@
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
 ~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
 - Allow equipping completed items directly from the Shop
+- Allow purchasing potions and other simple items
+- Allow selling items
+- Show Dregs in top right at all times
 
 ### Milestone 25.5 - Dungeon Crawling update
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
@@ -23,6 +26,11 @@
 - enable more than one map layout.
 - add an exit method that isn't the pause menu.
 
+### Milestone 25.6 - QoL
+- Add a way to view Party menu while at town
+- Go through all screens and make sure buttons are highlighted by default and controller can work on them
+- Fix cutoff in battlelog
+- Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
 
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
