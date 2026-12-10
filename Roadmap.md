@@ -57,6 +57,18 @@
 - Add basic music tracks to levels and combat
 
 
+### Milestone 29 - Char Customization
+- Update char create to have 5 color channels modified by shaders. Colors can be loot, with a post game item that unlocks full color wheel.
+- add accessory flags
+- add overall skins
+-update everywhere the art appears to use this image instead of a hardcoded asset
+- implement a consumable that let's you change colors later (maybe)
+- accessories are free to change any time.
+
+### Milestone 30 - Affinity
+- implement an affection system. Improves some stats and adds some lore / dialogue.
+- should be done from the inn
+- update innkeeper asset to not be Amalgamate
 
 ***
 # Completed
