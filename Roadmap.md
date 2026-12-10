@@ -26,12 +26,15 @@
 - enable more than one map layout.
 - add an exit method that isn't the pause menu.
 - Add enemy level scaling based on difficulty selected, and increase end of mission rewards based on this.
+- create loot tables (dictionary with vertex2 value for amount and drop rate)
+- update loot tables to have something worth farming as mission drops (class parts, affinity items, weapon parts etc)
 
 ### Milestone 25.6 - QoL
 - Add a way to view Party menu while at town
 - Go through all screens and make sure buttons are highlighted by default and controller can work on them
 - Fix cutoff in battlelog
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
+- add camera movement for selecting a target and remove the target list, so its a proper pointer.
 
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
