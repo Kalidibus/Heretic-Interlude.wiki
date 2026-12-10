@@ -25,6 +25,7 @@
 - make smaller packs visible on the world map and have them wander slowly. Colour code by relative level like in labyrinth games.
 - enable more than one map layout.
 - add an exit method that isn't the pause menu.
+- Add enemy level scaling based on difficulty selected, and increase end of mission rewards based on this.
 
 ### Milestone 25.6 - QoL
 - Add a way to view Party menu while at town
