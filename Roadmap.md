@@ -7,7 +7,7 @@
 ~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~  
 ~~- Finish porting remaining core 5 class skills over to new system~~    
 ~~- Implement "scales with" stat in skill files~~  
-- Fix skill tree bugs (crash on too many skills, red lines don't work properly)  
+~~- Fix skill tree bugs (crash on too many skills, red lines don't work properly)~~  
 - Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.   
 - Implement level / path restrictions for learning skills. (can be built into the .tres)
 - Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions.
