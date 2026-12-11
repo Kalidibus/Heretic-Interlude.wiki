@@ -10,7 +10,7 @@
 ~~- Fix skill tree bugs (crash on too many skills, red lines don't work properly)~~  
 ~~- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.~~   
 ~~- Implement level / path restrictions for learning skills. (can be built into the .tres)~~
-- Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions.
+- Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions. (done everyone but Fortress)
 
 ### Milestone 25 - Blacksmith Update
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
