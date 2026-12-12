@@ -1,17 +1,5 @@
 # In Work  
 
-### Milestone 23 - Ability Unlock Update  
-~~- Create Ability learning screen.~~  
-~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~  
-~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~  
-~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~  
-~~- Finish porting remaining core 5 class skills over to new system~~    
-~~- Implement "scales with" stat in skill files~~  
-~~- Fix skill tree bugs (crash on too many skills, red lines don't work properly)~~  
-~~- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.~~   
-~~- Implement level / path restrictions for learning skills. (can be built into the .tres)~~
-- Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions. (done everyone but Fortress)
-
 ### Milestone 25 - Blacksmith Update
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
 ~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
@@ -39,7 +27,7 @@
 
 ### Milestone 26.5 - MAW Update
 - Implement Boss "MAW Effigy". 
-- Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up.
+- Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up. Think Madoka witch labyrinths. Have story or puzzles or combat depending on which major lamentation it is.
 
 ### Milestone 27 - Glories Update  
 - Create 1-2 basic Glories that enemies drop. 
@@ -195,6 +183,17 @@
 ~~- Balance drops from enemies based on what you can get from Blacksmith.~~
 ~~- Bosses should drop blueprints for rare gear or glories~~
 
+### Milestone 23 - Ability Unlock Update - DONE 
+~~- Create Ability learning screen.~~  
+~~- Skill Trees should be updated, so that correct skill tree is loaded for each character~~  
+~~- Indicate Character name on the skill tree screen so it's obvious who you're upgrading~~  
+~~- Include UI and variables to allow for characters to have access to more than one skillbook.~~  
+~~- Finish porting remaining core 5 class skills over to new system~~    
+~~- Implement "scales with" stat in skill files~~  
+~~- Fix skill tree bugs (crash on too many skills, red lines don't work properly)~~  
+~~- Implement basic skill upgrading, with modifier changes for each skill. (don't do anything complicated for now, just small stat buffs). Increase MPCost per level as well.~~   
+~~- Implement level / path restrictions for learning skills. (can be built into the .tres)~~
+~~- Go back and clean up skill files to standardize to above and the newer simplified targetting / damage functions. (done everyone but Fortress)~~
 
 ### Milestone 24 - Mission Select Update - DONE
 ~~- Create a "Mission Rewards" screen for end of each battle.~~  
@@ -208,3 +207,4 @@
 ### Milestone 26 - Inn Update - DONE
 ~~- Create an innkeeper asset (placeholder is fine)~~
 ~~- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian.~~ 
+
