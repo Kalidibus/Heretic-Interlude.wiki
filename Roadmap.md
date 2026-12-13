@@ -1,14 +1,5 @@
 # In Work  
 
-### Milestone 25 - Blacksmith Update
-~~- Create a shopkeeper asset (placeholder is fine)~~  
-~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
-~~- Allow purchasing potions and other simple items~~
-~~- Allow selling items~~
-~~- Show Dregs in top right at all times~~
-- Allow equipping completed items directly from the Shop  
-
-
 ### Milestone 25.5 - Dungeon Crawling update
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
 - make smaller packs visible on the world map and have them wander slowly. Colour code by relative level like in labyrinth games.
@@ -205,7 +196,15 @@
 ### Milestone 24.5 - Level up Visibility - DONE
 ~~- Update the end of mission screen to include XP gain animations for whole party.~~
 
+### Milestone 25 - Blacksmith Update - DONE
+~~- Create a shopkeeper asset (placeholder is fine)~~  
+~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
+~~- Allow purchasing potions and other simple items~~
+~~- Allow selling items~~
+~~- Show Dregs in top right at all times~~
+
 ### Milestone 26 - Inn Update - DONE
 ~~- Create an innkeeper asset (placeholder is fine)~~
 ~~- Create a simple interface for resting, recovering MP / HP. Should cost some resources like Etrian.~~ 
+
 
