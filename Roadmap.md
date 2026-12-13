@@ -26,7 +26,7 @@
 - Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
 - Implement a consumable item that can be used to unlock a Glory slot for a character (start with 1- max 8?)
 
-## Milestone 28 - First start
+### Milestone 28 - First start
 - have a flag in Globals which toggles on / off first start for testing
 - when flag is on play "MADE WITH HATE" intro splash screen, and black screen with the intro story.
 - in either case have dregs in starting inventory to build first party.
