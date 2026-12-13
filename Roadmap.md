@@ -3,10 +3,11 @@
 ### Milestone 25 - Blacksmith Update
 ~~- Create a shopkeeper asset (placeholder is fine)~~  
 ~~- Create a basic interface for viewing owned blueprints, whether or not you have sufficient resources to craft them, and the ability to craft and equip them~~  
-- Allow equipping completed items directly from the Shop
-- Allow purchasing potions and other simple items
-- Allow selling items
-- Show Dregs in top right at all times
+~~- Allow purchasing potions and other simple items~~
+~~- Allow selling items~~
+~~- Show Dregs in top right at all times~~
+- Allow equipping completed items directly from the Shop  
+
 
 ### Milestone 25.5 - Dungeon Crawling update
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
