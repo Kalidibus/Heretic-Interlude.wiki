@@ -1,6 +1,6 @@
 # In Work  
 
-### Milestone 25.5 - Dungeon Crawling update
+### Milestone 27 - Dungeon Crawling update
 - Add treasure chests to dungeon tiles. They can contain random loot, and occasionally Ruinous Citrine or Dregs.
 - make smaller packs visible on the world map and have them wander slowly. Colour code by relative level like in labyrinth games.
 - enable more than one map layout.
@@ -9,7 +9,7 @@
 - create loot tables (dictionary with vertex2 value for amount and drop rate)
 - update loot tables to have something worth farming as mission drops (class parts, affinity items, weapon parts etc)
 
-### Milestone 25.6 - QoL
+### Milestone 28 - QoL
 - Add a way to view Party menu while at town
 - Go through all screens and make sure buttons are highlighted by default and controller can work on them
 - Fix cutoff in battlelog
@@ -17,27 +17,26 @@
 - add camera movement for selecting a target and remove the target list, so its a proper pointer.
 - fix whatever is causing xp to fail to apply sometimes around lv 2.
 
-### Milestone 26.5 - MAW Update
+### Milestone 29 - MAW Update
 - Implement Boss "MAW Effigy". 
 - Implement some way to hunt the Effigy in the mission. Should be actively pursuing them, not wandering around until they show up. Think Madoka witch labyrinths. Have story or puzzles or combat depending on which major lamentation it is.
 
-### Milestone 27 - Glories Update  
+### Milestone 30 - Glories Update  
 - Create 1-2 basic Glories that enemies drop. 
 - Include UI for upgrading Glories, and have the stat bonuses provided increase when necessary. 
 - Implement a consumable item that can be used to unlock a Glory slot for a character (start with 1- max 8?)
 
-### Milestone 28 - First start
+### Milestone 31 - First start
 - have a flag in Globals which toggles on / off first start for testing
 - when flag is on play "MADE WITH HATE" intro splash screen, and black screen with the intro story.
 - in either case have dregs in starting inventory to build first party.
 - gray out non-guild buttons on first start
 
-### Milestone 28 - Sound FX
+### Milestone 32 - Sound FX
 - Add Sound FX to buttons, selections, attacks
 - Add basic music tracks to levels and combat
 
-
-### Milestone 29 - Char Customization
+### Milestone 33 - Char Customization
 - Update char create to have 5 color channels modified by shaders. Colors can be loot, with a post game item that unlocks full color wheel.
 - add accessory flags
 - add overall skins
@@ -45,7 +44,7 @@
 - implement a consumable that let's you change colors later (maybe)
 - accessories are free to change any time.
 
-### Milestone 30 - Affinity
+### Milestone 34 - Affinity
 - implement an affection system. Improves some stats and adds some lore / dialogue.
 - should be done from the inn
 - update innkeeper asset to not be Amalgamate
