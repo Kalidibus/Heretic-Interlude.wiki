@@ -12,7 +12,8 @@
 - update loot tables to have something worth farming as mission drops (class parts, affinity items, weapon parts etc)
 
 ### Milestone 28 - QoL
-- Add a way to view Party menu while at town
+~~- Add a way to view Party menu while at town~~  
+~~- Update skill tree to improve visibility of available upgrades.~~  
 - Go through all screens and make sure buttons are highlighted by default and controller can work on them
 - Fix cutoff in battlelog
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
