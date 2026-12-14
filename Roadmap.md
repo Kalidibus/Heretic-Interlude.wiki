@@ -44,6 +44,11 @@
 - implement a consumable that let's you change colors later (maybe)
 - accessories are free to change any time.
 
+# Milestone 35 - The Big UI Update
+- Review all screens in game and create UI assets for them. Build the artstyle and world. 
+
+# Release 1 Complete
+
 ### Milestone 34 - Affinity
 - implement an affection system. Improves some stats and adds some lore / dialogue.
 - should be done from the inn
