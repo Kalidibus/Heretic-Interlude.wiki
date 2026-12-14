@@ -49,12 +49,30 @@
 ### Milestone 35 - The Big UI Update
 - Review all screens in game and create UI assets for them. Build the artstyle and world. 
 
+### Milestone 36 - Class Assets
+- Finalize class assets for the 9 classes in game currently.
+
 # Update 1.1
 
-### Milestone 34 - Affinity
+### Affinity System
 - implement an affection system. Improves some stats and adds some lore / dialogue.
 - should be done from the inn
 - update innkeeper asset to not be Amalgamate
+
+### New Class - TBD
+- Skills and Asset for a new class
+
+### New Boss - TBD
+- Story, mission, Asset, and Fight for a new boss.
+
+### New Enemies - TBD
+- New mobs and an unlock of a new area
+
+### New Glories - TBD
+-  New glories that drop from the new area and boss
+
+### New Equipment - TBD
+- New weapons and eqp from the new area and boss.
 
 ***
 # Completed
