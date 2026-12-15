@@ -16,6 +16,7 @@
 ~~- Update skill tree to improve visibility of available upgrades.~~  
 - Go through all screens and make sure buttons are highlighted by default and controller can work on them
 - Fix cutoff in battlelog
+- Fix saves not working
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
 - add camera movement for selecting a target and remove the target list, so its a proper pointer.
 - fix whatever is causing xp to fail to apply sometimes around lv 2.
