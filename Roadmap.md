@@ -15,9 +15,9 @@
 ~~- Add a way to view Party menu while at town~~  
 ~~- Update skill tree to improve visibility of available upgrades.~~  
 ~~- fix whatever is causing xp to fail to apply sometimes around lv 2.~~  
+~~- Fix saves not working~~ 
 - Go through all screens and make sure buttons are highlighted by default and controller can work on them
 - Fix cutoff in battlelog
-- Fix saves not working
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
 - add camera movement for selecting a target and remove the target list, so its a proper pointer.
 - Include fine grained position / scale values for monsters. Update EnemyDict to not use statically typed everything for monsters, reference skill / item dict. May be better to transfer these to resources? 
