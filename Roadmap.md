@@ -20,6 +20,7 @@
 - Fix saves not working
 - Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)
 - add camera movement for selecting a target and remove the target list, so its a proper pointer.
+- Include fine grained position / scale values for monsters. Update EnemyDict to not use statically typed everything for monsters, reference skill / item dict. May be better to transfer these to resources? 
 
 
 ### Milestone 29 - MAW Update
