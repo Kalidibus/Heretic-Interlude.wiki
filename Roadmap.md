@@ -9,7 +9,7 @@
 - make smaller packs visible on the world map and have them wander slowly. Colour code by relative level like in labyrinth games.
 - enable more than one map layout.
 - add an exit method that isn't the pause menu.
-- update loot tables to have something worth farming as mission drops (class parts, affinity items, weapon parts etc)
+~~- update loot tables to have something worth farming as mission drops (class parts, affinity items, weapon parts etc)~~
 
 ### Milestone 28 - QoL
 ~~- Add a way to view Party menu while at town~~  
