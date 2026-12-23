@@ -13,7 +13,8 @@
 ~~- Include fine grained position / scale values for monsters.~~   
 ~~- Adjust starting stats to better differentiate classes (ie Fel Mage shouldn't have such high defense)~~  
 ~~- Go through all screens and make sure buttons are highlighted by default and controller can work on them~~  
-- add camera movement for selecting a target and remove the target list, so its a proper pointer.
+~~- add camera movement for selecting a target and remove the target list, so its a proper pointer.~~  
+- Add same targetting system for ally targets as well. 
 
 
 
@@ -29,7 +30,8 @@
 
 
 ### Milestone 32 - Sound FX
-- Add Sound FX to buttons, selections, attacks
+~~- Add Sound FX to buttons, selections~~
+- Add SFX to attacks
 - Add basic music tracks to levels and combat
 
 ### Milestone 33 - Char Customization
